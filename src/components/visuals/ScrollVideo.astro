@@ -6,7 +6,11 @@
  * it leaves at the top; scrolling back plays it backward. The time glides
  * after the scroll (a short ease), so it moves slowly and smoothly.
  *
- * The file is encoded for seeking: a keyframe every 6th frame, no B-frames, no sound
+ * With `end` the last frame comes earlier on that way and is held after
+ * it: 0.5 ends the film with the box in the middle of the screen (the Fund
+ * 3 pack, owner, 2026-11-30), so the file needs no frozen frames.
+ *
+ * The file is encoded for seeking: a keyframe every few frames, no B-frames, no sound
  * (see visuals/README.md). It loads only when the box comes within
  * 800px of the screen; until then, and without JavaScript, the poster shows.
  * Decorative: the card's title says what the article is about.
@@ -18,11 +22,13 @@ interface Props {
    *  fast"): at most this many seconds of video per second, so a quick
    *  scroll does not whip through it; it glides after the scroll instead. */
   maxRate?: number;
+  /** Where on the box's way (0–1) the last frame is reached; default 1. */
+  end?: number;
 }
-const { src, poster, maxRate } = Astro.props;
+const { src, poster, maxRate, end } = Astro.props;
 ---
 
-<div class="scroll-video" data-scroll-video data-max-rate={maxRate}>
+<div class="scroll-video" data-scroll-video data-max-rate={maxRate} data-end={end}>
   <video muted playsinline preload="none" poster={poster} data-src={src} aria-hidden="true" tabindex="-1"></video>
 </div>
 
@@ -35,12 +41,13 @@ const { src, poster, maxRate } = Astro.props;
     const video = box.querySelector('video')!;
     let ready = false, visible = false, frame = 0, shown = 0, last = 0;
     const maxRate = Number(box.dataset.maxRate) || Infinity;
+    const end = Number(box.dataset.end) || 1;
 
     // Where the box is on its way through the viewport: 0 entering at the
-    // bottom, 1 leaving at the top.
+    // bottom, 1 leaving at the top (or at `end`, after which it holds).
     const progress = () => {
       const r = box.getBoundingClientRect();
-      return clamp((innerHeight - r.top) / (innerHeight + r.height));
+      return clamp((innerHeight - r.top) / (innerHeight + r.height) / end);
     };
 
     function tick(now: number) {

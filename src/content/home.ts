@@ -593,8 +593,10 @@ export type Article = {
   visual?: 'robot-arm';
   /** Instead of an image: a video that plays with the scroll (paths under
    *  public/; ScrollVideo.astro). */
-  /** `maxRate`: at most this many seconds of video per second of scrolling. */
-  video?: { src: string; poster: string; maxRate?: number };
+  /** `maxRate`: at most this many seconds of video per second of scrolling.
+   *  `end`: where on the card's way through the screen (0–1) the film ends
+   *  and holds its last frame. */
+  video?: { src: string; poster: string; maxRate?: number; end?: number };
   /** Instead of an image: a photo that drifts with the scroll, with an
    * optional photo credit in its top-left corner. */
   scrollPhoto?: { src: string; credit?: { label: string; href: string } };
@@ -648,7 +650,7 @@ export const insights = {
       // the moment the card is in the middle of the screen (the full film
       // showed the back there, and cannot loop: the pack ends bigger than it
       // starts). Every frame a keyframe so it never jumps; no speed cap.
-      video: { src: '/visuals/fund-3-pack.mp4', poster: '/visuals/fund-3-pack-poster.jpg' },
+      video: { src: '/visuals/fund-3-pack.mp4', poster: '/visuals/fund-3-pack-poster.jpg', end: 0.5 },
     },
   ] as Article[],
   allLink: { label: 'All insights', href: '/insights' } as Cta,

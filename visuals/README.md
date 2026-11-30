@@ -39,17 +39,20 @@ Notes on the files in `public/visuals/`, served as they are under `/forwardone/v
   FUND / 3 pack on the third Insights card, played with the scroll
   (`ScrollVideo.astro`). From the supplied 1248 × 1664 film (10 s: front,
   back at 5 s, front again, larger, at 10 s): its second half (back →
-  front), then the last frame held for as long, so the pack is fully round
-  to the front when the card is in the middle of the screen and stays
-  there. (The whole film, reversed, starting at 5 s and a speed cap were
-  tried the same day; the film cannot loop, the pack ends larger.) Sound
-  removed, cropped to the card's 5:7 (centred), 720 × 1008, every frame a
-  keyframe so scrubbing never jumps, 2.2 MB; first frame as poster:
+  front), 5 s. The card's `end: 0.5` makes the film end with the card in
+  the middle of the screen and hold the last frame after that. (The whole
+  film, reversed, starting at 5 s, a speed cap and a 5 s frozen tail in
+  the file were tried the same day; the film cannot loop, the pack ends
+  larger.) Sound removed, cropped to the card's 5:7 (centred), 1080 × 1512
+  (sharp at 2× on the card, which is at most about 515 px wide; at 720 px
+  wide and CRF 27 the red label's small text smudged), a keyframe every
+  4th frame and no B-frames so scrubbing stays light, 2.1 MB; first frame
+  as poster:
 
   ```
-  ffmpeg -ss 5 -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008,tpad=stop_mode=clone:stop_duration=5.04" \
-    -c:v libx264 -preset slow -crf 27 -g 1 -keyint_min 1 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
-  ffmpeg -i fund-3-pack.mp4 -frames:v 1 -q:v 4 fund-3-pack-poster.jpg
+  ffmpeg -ss 5 -i in.mp4 -an -vf "crop=1188:1664,scale=1080:1512:flags=lanczos" \
+    -c:v libx264 -preset slow -crf 20 -g 4 -keyint_min 4 -bf 0 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
+  ffmpeg -i fund-3-pack.mp4 -frames:v 1 -vf scale=720:-2:flags=lanczos -q:v 4 fund-3-pack-poster.jpg
   ```
 - `munich-skyline.jpg` (2026-11-19): the Munich Insights card, the skyline
   with the Alps (photo by Julian Ostarek, unsplash.com/@jlnstrk, credited

@@ -23,7 +23,7 @@ import ScrollPhoto from '@components/visuals/ScrollPhoto.astro';
               ) : a.scrollPhoto ? (
                 <ScrollPhoto src={href(a.scrollPhoto.src)} credit={a.scrollPhoto.credit} />
               ) : a.video ? (
-                <ScrollVideo src={href(a.video.src)} poster={href(a.video.poster)} maxRate={a.video.maxRate} />
+                <ScrollVideo src={href(a.video.src)} poster={href(a.video.poster)} maxRate={a.video.maxRate} end={a.video.end} />
               ) : isPlaceholder(a.image) ? (
                 <Placeholder value={a.image} />
               ) : (

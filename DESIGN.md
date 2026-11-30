@@ -604,6 +604,11 @@ screens the list stacks under the CTA.
   back; the dithered version tried on 2026-11-18 was removed), and before
   that the drawn street map of 2026-10-19 (`MunichMap.astro`, in the git
   history).
+- Third Insights card (Fund 3, owner 2026-11-30): the FUND / 3 pack film
+  played with the scroll by `ScrollVideo.astro`, turning from its back to
+  its front. With `end: 0.5` the film ends when the card is in the middle
+  of the screen and holds its last frame from there (5 s file, 1080 × 1512
+  so the red label's small print stays sharp; see `visuals/README.md`).
 - Insights: on desktop the H2 runs at most 6 of the 12 grid
   columns (fluid, from the wrap width); full width at ≤880px.
 - Closing ("Serious about performance? So are we."): title and buttons
