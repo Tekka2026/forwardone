@@ -634,10 +634,12 @@ export const insights = {
       },
     },
     {
-      title: 'Fund III: doubling down on Europe’s industrial technology winners',
+      // "Fund 3" in the title (owner, 2026-11-30; was "Fund III"). The slug
+      // stays, so links and the CMS address keep working.
+      title: 'Fund 3: doubling down on Europe’s industrial technology winners',
       slug: 'fund-iii-doubling-down-on-europes-industrial-technology-winners',
       intro: 'Why our third fund keeps the same discipline: invest early, then back the companies that deliver.',
-      image: '[PLACEHOLDER: image]',
+      image: '/visuals/fund-3-pack.jpg', // owner, 2026-11-30: the FUND / 3 pack, 600 × 800, 39 KB
     },
   ] as Article[],
   allLink: { label: 'All insights', href: '/insights' } as Cta,

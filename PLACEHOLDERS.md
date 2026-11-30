@@ -23,7 +23,6 @@ invented; replace the value in the file named and the marker disappears.
 | Proof slider | `caseStudies.groups[0].items[4].outcome` | The buyer of Aito ("Acquired by [buyer]."). Also in the brand guidelines' Foundations. |
 | The team | `partners.people[2].quote` | Quote from Robin van Boxsel. |
 | The team | `partners.people[3].quote` | Quote from Paul Pruijmboom. |
-| Insights | `insights.articles[2].image` | Visual for the third featured article (the first has the robot arm, the second the Munich flyover video), 5:7 portrait (cropped to 7:5 landscape on phones, so keep the subject centred). Drop files in `public/insights/` and set the path; until then a flat light grey box. |
 | Insights | `insights.articles[*].slug` | Slugs are derived from titles; match them to the CMS slugs when the news collection is migrated. |
 
 ## The ____ Pitch (`src/content/pitch.ts`, page `/the-pitch`)
