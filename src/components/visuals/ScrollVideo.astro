@@ -14,11 +14,15 @@
 interface Props {
   src: string;
   poster: string;
+  /** Optional speed limit (owner, 2026-11-30, the Fund 3 pack: "less
+   *  fast"): at most this many seconds of video per second, so a quick
+   *  scroll does not whip through it; it glides after the scroll instead. */
+  maxRate?: number;
 }
-const { src, poster } = Astro.props;
+const { src, poster, maxRate } = Astro.props;
 ---
 
-<div class="scroll-video" data-scroll-video>
+<div class="scroll-video" data-scroll-video data-max-rate={maxRate}>
   <video muted playsinline preload="none" poster={poster} data-src={src} aria-hidden="true" tabindex="-1"></video>
 </div>
 
@@ -29,7 +33,8 @@ const { src, poster } = Astro.props;
 
   for (const box of Array.from(boxes)) {
     const video = box.querySelector('video')!;
-    let ready = false, visible = false, frame = 0, shown = 0;
+    let ready = false, visible = false, frame = 0, shown = 0, last = 0;
+    const maxRate = Number(box.dataset.maxRate) || Infinity;
 
     // Where the box is on its way through the viewport: 0 entering at the
     // bottom, 1 leaving at the top.
@@ -38,14 +43,20 @@ const { src, poster } = Astro.props;
       return clamp((innerHeight - r.top) / (innerHeight + r.height));
     };
 
-    function tick() {
+    function tick(now: number) {
       frame = 0;
       if (!ready || !video.duration) return;
       const target = progress() * (video.duration - 0.05);
-      shown += (target - shown) * EASE;
+      const dt = last ? Math.min(0.1, (now - last) / 1000) : 1 / 60;
+      last = now;
+      let step = (target - shown) * EASE;
+      const cap = maxRate * dt;
+      if (Math.abs(step) > cap) step = Math.sign(step) * cap;
+      shown += step;
       if (Math.abs(target - shown) < 0.004) shown = target;
       if (!video.seeking && Math.abs(video.currentTime - shown) > 1 / 60) video.currentTime = shown;
       if (visible && (shown !== target || video.seeking)) frame = requestAnimationFrame(tick);
+      else last = 0;
     }
     const wake = () => { if (!frame) frame = requestAnimationFrame(tick); };
 

@@ -37,15 +37,16 @@ Notes on the files in `public/visuals/`, served as they are under `/forwardone/v
   ```
 - `fund-3-pack.mp4` and `fund-3-pack-poster.jpg` (owner, 2026-11-30): the
   FUND / 3 pack turning, on the third Insights card, played with the
-  scroll (`ScrollVideo.astro`). From the supplied 1248 × 1664 file (10 s),
-  from second 5 to the end (owner: start at second 5, do not carry on past
-  the end), so 5 s: back → FUND / 3 front. Sound removed, cropped to the
-  card's 5:7 (centred), 720 × 1008, a keyframe every 6th frame for
-  seeking, 0.4 MB; first frame as poster:
+  scroll (`ScrollVideo.astro`, `maxRate: 1`: never faster than the film's
+  own speed, owner: "less fast"). The whole supplied 1248 × 1664 film
+  (10 s; starting at 5 s was tried the same day and dropped). Sound
+  removed, cropped to the card's 5:7 (centred), 720 × 1008, every frame a
+  keyframe so scrubbing never jumps (a keyframe every 6th frame made some
+  browsers skip), 1.8 MB; first frame as poster:
 
   ```
-  ffmpeg -ss 5 -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008" -c:v libx264 -preset slow -crf 28 \
-    -g 6 -keyint_min 6 -bf 0 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
+  ffmpeg -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008" -c:v libx264 -preset slow -crf 27 \
+    -g 1 -keyint_min 1 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
   ffmpeg -i fund-3-pack.mp4 -frames:v 1 -q:v 4 fund-3-pack-poster.jpg
   ```
 - `munich-skyline.jpg` (2026-11-19): the Munich Insights card, the skyline

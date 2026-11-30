@@ -593,7 +593,8 @@ export type Article = {
   visual?: 'robot-arm';
   /** Instead of an image: a video that plays with the scroll (paths under
    *  public/; ScrollVideo.astro). */
-  video?: { src: string; poster: string };
+  /** `maxRate`: at most this many seconds of video per second of scrolling. */
+  video?: { src: string; poster: string; maxRate?: number };
   /** Instead of an image: a photo that drifts with the scroll, with an
    * optional photo credit in its top-left corner. */
   scrollPhoto?: { src: string; credit?: { label: string; href: string } };
@@ -642,9 +643,10 @@ export const insights = {
       image: '',
       // The FUND / 3 pack turning once (owner, 2026-11-30; it replaced the
       // still of the pack the same day), played with the scroll as the
-      // Munich flyover was; the film from its second 5 to the end (owner,
-      // 2026-11-30): 720 × 1008, keyframe every 6th frame, 0.4 MB.
-      video: { src: '/visuals/fund-3-pack.mp4', poster: '/visuals/fund-3-pack-poster.jpg' },
+      // Munich flyover was; the whole film from second 0 (owner, 2026-11-30,
+      // after trying a start at 5 s), every frame a keyframe so it never
+      // jumps, and at most at its natural speed ("less fast").
+      video: { src: '/visuals/fund-3-pack.mp4', poster: '/visuals/fund-3-pack-poster.jpg', maxRate: 1 },
     },
   ] as Article[],
   allLink: { label: 'All insights', href: '/insights' } as Cta,
