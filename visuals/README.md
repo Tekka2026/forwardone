@@ -37,15 +37,15 @@ Notes on the files in `public/visuals/`, served as they are under `/forwardone/v
   ```
 - `fund-3-pack.mp4` and `fund-3-pack-poster.jpg` (owner, 2026-11-30): the
   FUND / 3 pack turning, on the third Insights card, played with the
-  scroll (`ScrollVideo.astro`, `maxRate: 1`: never faster than the film's
-  own speed, owner: "less fast"). The whole supplied 1248 × 1664 film
-  (10 s; starting at 5 s was tried the same day and dropped). Sound
+  scroll (`ScrollVideo.astro`). The whole supplied 1248 × 1664 film
+  (10 s), reversed (owner: "invert the video"; a start at 5 s and a speed
+  cap were tried the same day and dropped). Sound
   removed, cropped to the card's 5:7 (centred), 720 × 1008, every frame a
   keyframe so scrubbing never jumps (a keyframe every 6th frame made some
   browsers skip), 1.8 MB; first frame as poster:
 
   ```
-  ffmpeg -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008" -c:v libx264 -preset slow -crf 27 \
+  ffmpeg -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008,reverse" -c:v libx264 -preset slow -crf 27 \
     -g 1 -keyint_min 1 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
   ffmpeg -i fund-3-pack.mp4 -frames:v 1 -q:v 4 fund-3-pack-poster.jpg
   ```

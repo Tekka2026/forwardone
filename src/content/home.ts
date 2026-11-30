@@ -643,10 +643,10 @@ export const insights = {
       image: '',
       // The FUND / 3 pack turning once (owner, 2026-11-30; it replaced the
       // still of the pack the same day), played with the scroll as the
-      // Munich flyover was; the whole film from second 0 (owner, 2026-11-30,
-      // after trying a start at 5 s), every frame a keyframe so it never
-      // jumps, and at most at its natural speed ("less fast").
-      video: { src: '/visuals/fund-3-pack.mp4', poster: '/visuals/fund-3-pack-poster.jpg', maxRate: 1 },
+      // Munich flyover was; the whole film reversed (owner, 2026-11-30: "invert
+      // the video"), every frame a keyframe so it never jumps; no speed cap
+      // ("don't do the slow motion", maxRate dropped).
+      video: { src: '/visuals/fund-3-pack.mp4', poster: '/visuals/fund-3-pack-poster.jpg' },
     },
   ] as Article[],
   allLink: { label: 'All insights', href: '/insights' } as Cta,
