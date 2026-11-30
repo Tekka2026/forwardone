@@ -36,17 +36,19 @@ Notes on the files in `public/visuals/`, served as they are under `/forwardone/v
   ffmpeg -i munich-flyover-2.mp4 -vf "select=eq(n\,0)" -frames:v 1 -q:v 5 munich-flyover-2.jpg
   ```
 - `fund-3-pack.mp4` and `fund-3-pack-poster.jpg` (owner, 2026-11-30): the
-  FUND / 3 pack turning, on the third Insights card, played with the
-  scroll (`ScrollVideo.astro`). The whole supplied 1248 × 1664 film
-  (10 s), reversed (owner: "invert the video"; a start at 5 s and a speed
-  cap were tried the same day and dropped). Sound
+  FUND / 3 pack on the third Insights card, played with the scroll
+  (`ScrollVideo.astro`). From the supplied 1248 × 1664 film (10 s: front,
+  back at 5 s, front again, larger, at 10 s): its second half (back →
+  front), then the last frame held for as long, so the pack is fully round
+  to the front when the card is in the middle of the screen and stays
+  there. (The whole film, reversed, starting at 5 s and a speed cap were
+  tried the same day; the film cannot loop, the pack ends larger.) Sound
   removed, cropped to the card's 5:7 (centred), 720 × 1008, every frame a
-  keyframe so scrubbing never jumps (a keyframe every 6th frame made some
-  browsers skip), 1.8 MB; first frame as poster:
+  keyframe so scrubbing never jumps, 2.2 MB; first frame as poster:
 
   ```
-  ffmpeg -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008,reverse" -c:v libx264 -preset slow -crf 27 \
-    -g 1 -keyint_min 1 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
+  ffmpeg -ss 5 -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008,tpad=stop_mode=clone:stop_duration=5.04" \
+    -c:v libx264 -preset slow -crf 27 -g 1 -keyint_min 1 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
   ffmpeg -i fund-3-pack.mp4 -frames:v 1 -q:v 4 fund-3-pack-poster.jpg
   ```
 - `munich-skyline.jpg` (2026-11-19): the Munich Insights card, the skyline
