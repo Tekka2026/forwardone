@@ -38,14 +38,14 @@ Notes on the files in `public/visuals/`, served as they are under `/forwardone/v
 - `fund-3-pack.mp4` and `fund-3-pack-poster.jpg` (owner, 2026-11-30): the
   FUND / 3 pack turning, on the third Insights card, played with the
   scroll (`ScrollVideo.astro`). From the supplied 1248 × 1664 file (10 s),
-  all of it, but starting at second 5 (owner): 5–10 s, then 0–5 s, so the
-  turn runs back → front → back. Sound removed, cropped to the card's 5:7
-  (centred), 720 × 1008, a keyframe every 6th frame for seeking, 0.8 MB;
-  first frame as poster:
+  from second 5 to the end (owner: start at second 5, do not carry on past
+  the end), so 5 s: back → FUND / 3 front. Sound removed, cropped to the
+  card's 5:7 (centred), 720 × 1008, a keyframe every 6th frame for
+  seeking, 0.4 MB; first frame as poster:
 
   ```
-  ffmpeg -i in.mp4 -an -filter_complex "[0:v]crop=1188:1664,scale=720:1008,split[a][b];[a]trim=start=5,setpts=PTS-STARTPTS[p1];[b]trim=end=5,setpts=PTS-STARTPTS[p2];[p1][p2]concat=n=2:v=1[out]" \
-    -map "[out]" -r 24 -c:v libx264 -preset slow -crf 28 -g 6 -keyint_min 6 -bf 0 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
+  ffmpeg -ss 5 -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008" -c:v libx264 -preset slow -crf 28 \
+    -g 6 -keyint_min 6 -bf 0 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
   ffmpeg -i fund-3-pack.mp4 -frames:v 1 -q:v 4 fund-3-pack-poster.jpg
   ```
 - `munich-skyline.jpg` (2026-11-19): the Munich Insights card, the skyline
