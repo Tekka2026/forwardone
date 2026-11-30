@@ -10,7 +10,7 @@
  *
  * What makes it photoreal: physically based materials (powder-coat paint
  * with a fine grain in its roughness and relief, black anodised aluminium,
- * a glossy yellow cap), rounded edges on every part, image-based studio
+ * a glossy Harvest-amber cap), rounded edges on every part, image-based studio
  * lighting (RoomEnvironment) plus a key, fill and rim light that keep their
  * place relative to the camera, soft shadows on the arm itself and on the
  * floor, a contact shadow under the base, and filmic (Neutral) tone mapping.
@@ -160,8 +160,9 @@ function materials() {
   const metal = new THREE.MeshPhysicalMaterial({ color: 0x2a2b2f, roughness: 0.36, metalness: 0.85, envMapIntensity: 1.2 });
   const steel = new THREE.MeshPhysicalMaterial({ color: 0xb9bcc0, roughness: 0.28, metalness: 1 }); // bolt heads
   const sensor = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#FFEA6D'), roughness: 0.34, metalness: 0, clearcoat: 0.6, clearcoatRoughness: 0.18,
-    sheen: 0.2, sheenRoughness: 0.6, sheenColor: new THREE.Color('#fff4b0'),
+    // Harvest, the brand's amber (owner, 2026-11-30; was Solar #FFEA6D).
+    color: new THREE.Color('#DB8E00'), roughness: 0.34, metalness: 0, clearcoat: 0.6, clearcoatRoughness: 0.18,
+    sheen: 0.2, sheenRoughness: 0.6, sheenColor: new THREE.Color('#f2c46b'),
   });
   const rubber = new THREE.MeshPhysicalMaterial({ color: 0x0d0d0e, roughness: 0.82, metalness: 0 });
   return { paint, dark, anodized, metal, steel, sensor, rubber };

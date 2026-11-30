@@ -573,7 +573,7 @@ screens the list stacks under the CTA.
   materials: satin black powder coat with a fine grain in its roughness and
   relief (a few percent only) on the links, black anodised aluminium on the
   tool changer and gripper, steel bolt heads on the base plate and the J2
-  motor cover, a glossy clear-coated yellow (#FFEA6D) sensor with a black
+  motor cover, a glossy clear-coated Harvest (#DB8E00; owner, 2026-11-30) sensor with a black
   name plate. Lit by an image-based studio environment (RoomEnvironment)
   plus a key light (upper left, casting soft VSM shadows on the arm and
   the floor), a fill and a rim, all three turning with the camera; a
