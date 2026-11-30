@@ -36,13 +36,14 @@ Notes on the files in `public/visuals/`, served as they are under `/forwardone/v
   ffmpeg -i munich-flyover-2.mp4 -vf "select=eq(n\,0)" -frames:v 1 -q:v 5 munich-flyover-2.jpg
   ```
 - `fund-3-pack.mp4` and `fund-3-pack-poster.jpg` (owner, 2026-11-30): the
-  FUND / 3 pack turning once (10 s), on the third Insights card, played
-  with the scroll (`ScrollVideo.astro`). From the supplied 1248 × 1664
-  file: sound removed, cropped to the card's 5:7 (centred), 720 × 1008,
-  a keyframe every 6th frame for seeking, 0.8 MB; first frame as poster:
+  FUND / 3 pack turning, on the third Insights card, played with the
+  scroll (`ScrollVideo.astro`). From the supplied 1248 × 1664 file (10 s),
+  starting at a quarter of it (2.51 s; owner, 2026-11-30), so 7.5 s: sound
+  removed, cropped to the card's 5:7 (centred), 720 × 1008, a keyframe
+  every 6th frame for seeking, 0.6 MB; first frame as poster:
 
   ```
-  ffmpeg -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008" -c:v libx264 -preset slow -crf 28 \
+  ffmpeg -ss 2.5125 -i in.mp4 -an -vf "crop=1188:1664,scale=720:1008" -c:v libx264 -preset slow -crf 28 \
     -g 6 -keyint_min 6 -bf 0 -pix_fmt yuv420p -movflags +faststart fund-3-pack.mp4
   ffmpeg -i fund-3-pack.mp4 -frames:v 1 -q:v 4 fund-3-pack-poster.jpg
   ```

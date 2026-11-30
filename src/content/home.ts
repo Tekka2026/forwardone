@@ -642,7 +642,8 @@ export const insights = {
       image: '',
       // The FUND / 3 pack turning once (owner, 2026-11-30; it replaced the
       // still of the pack the same day), played with the scroll as the
-      // Munich flyover was: 720 × 1008, keyframe every 6th frame, 0.8 MB.
+      // Munich flyover was, from a quarter into the supplied video (owner,
+      // 2026-11-30): 720 × 1008, keyframe every 6th frame, 0.6 MB.
       video: { src: '/visuals/fund-3-pack.mp4', poster: '/visuals/fund-3-pack-poster.jpg' },
     },
   ] as Article[],
