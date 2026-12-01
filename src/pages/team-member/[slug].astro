@@ -1,0 +1,13 @@
+---
+/** The current site's team addresses (/team-member/:slug) → /team/:slug (2026-12-01, A0049). */
+import Redirect from '@layouts/Redirect.astro';
+import { team } from '@content/team';
+
+export function getStaticPaths() {
+  return team.map((m) => ({ params: { slug: m.slug } }));
+}
+
+const { slug } = Astro.params;
+---
+
+<Redirect to={`/team/${slug}`} />

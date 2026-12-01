@@ -22,54 +22,57 @@ export type NavSection = {
  */
 export const LP_LOGIN_URL = 'https://example.com/LP_LOGIN_URL';
 
-/** Primary menu, left → right. Children render as dropdown / accordion. */
+/** Jobs at FORWARD.one and in the portfolio (the current site's careers
+ *  board, linked from its About page). */
+export const CAREERS_URL = 'https://careers.forward.one/companies';
+
+/** Primary menu, left → right. Children render as dropdown / accordion.
+ *  Since 2026-12-01 (owner, A0049, after comparing forward.one, Index
+ *  Ventures, Lux Capital, Highland Europe and Kleiner Perkins): five flat
+ *  sections; children point to the groups on each section page (anchors),
+ *  never to the section page itself. Was Strategy, Portfolio, Investors,
+ *  Insights, About with sub-pages. */
 export const primaryNav: NavSection[] = [
-  {
-    label: 'Strategy',
-    href: '/strategy',
-    children: [
-      { label: 'Investment focus', href: '/strategy/focus' },
-      { label: 'The Playbook', href: '/strategy/playbook' },
-      { label: 'Fund III', href: '/strategy/fund-iii' },
-    ],
-  },
   {
     label: 'Portfolio',
     href: '/portfolio',
     children: [
-      { label: 'All companies', href: '/portfolio' },
-      { label: 'Case studies', href: '/portfolio/case-studies' },
-      { label: 'Exits', href: '/portfolio/exits' },
+      { label: 'Current companies', href: '/portfolio#current' },
+      { label: 'Exits', href: '/portfolio#exits' },
+    ],
+  },
+  {
+    label: 'Team',
+    href: '/team',
+    children: [
+      { label: 'Investment team', href: '/team#investment-team' },
+      { label: 'Operations', href: '/team#operations' },
+      { label: 'Venture partners', href: '/team#venture-partners' },
+      { label: 'Careers', href: CAREERS_URL, external: true },
+    ],
+  },
+  {
+    label: 'Approach',
+    href: '/approach',
+    children: [{ label: 'The Playbook', href: '/approach/playbook' }],
+  },
+  {
+    label: 'Insights',
+    href: '/insights',
+    children: [
+      { label: 'Perspectives', href: '/insights#perspectives' },
+      { label: 'Announcements', href: '/insights#announcements' },
+      { label: 'Guides', href: '/insights#guides' },
+      { label: 'Events', href: '/events' },
+      { label: 'Media kit', href: '/media-kit' },
     ],
   },
   {
     label: 'Investors',
     href: '/investors',
     children: [
-      { label: 'Why FORWARD.one', href: '/investors' },
-      { label: 'Funds & track record', href: '/investors/funds' },
-      { label: 'Responsible investing (SFDR)', href: '/investors/sfdr' },
-      { label: 'Reporting & LP login', href: LP_LOGIN_URL, external: true },
-      { label: 'Contact IR', href: '/investors/contact' },
-    ],
-  },
-  {
-    label: 'Insights',
-    href: '/insights',
-    children: [
-      { label: 'The Playbook articles', href: '/insights/playbook' },
-      { label: 'News', href: '/insights/news' },
-      { label: 'Media kit', href: '/insights/media-kit' },
-    ],
-  },
-  {
-    label: 'About',
-    href: '/about',
-    children: [
-      { label: 'Manifesto', href: '/about' },
-      { label: 'Team', href: '/about/team' },
-      { label: 'Venture partners', href: '/about/venture-partners' },
-      { label: 'Careers', href: '/about/careers' },
+      { label: 'LP login', href: LP_LOGIN_URL, external: true },
+      { label: 'Disclosures (SFDR)', href: '/disclosures' },
     ],
   },
 ];
@@ -140,7 +143,8 @@ export const navGreeting = {
   },
 };
 
-/** Utility links, shown inside the navigation panel. */
+/** Utility links. LP login sits under Investors in the menu and the footer
+ *  (2026-12-01; it was a button in the top strip, A0049). */
 export const utilityNav = {
   lpLogin: { label: 'LP login', href: LP_LOGIN_URL, external: true },
 };
@@ -150,7 +154,10 @@ export const footer = {
   columns: primaryNav,
   contact: {
     heading: 'Contact',
+    /** The heading links to the contact page (2026-12-01). */
+    href: '/contact',
     lines: [
+      { label: 'Founders', value: 'Pitch us', href: '/pitch' },
       { label: 'General', value: 'info@forward.one', href: 'mailto:info@forward.one' },
       { label: 'Investor relations', value: 'ir@forward.one', href: 'mailto:ir@forward.one' },
       { label: 'Media', value: 'media@forward.one', href: 'mailto:media@forward.one' },
@@ -159,8 +166,10 @@ export const footer = {
   },
   legal: [
     { label: 'Privacy', href: '/privacy' },
-    { label: 'SFDR', href: '/investors/sfdr' },
+    { label: 'Cookies', href: '/cookies' },
+    { label: 'Terms of use', href: '/terms' },
     { label: 'Disclaimer', href: '/disclaimer' },
+    { label: 'Disclosures', href: '/disclosures' },
   ],
   /** Centred above the partner logos. */
   partnersLabel: 'Member of:',

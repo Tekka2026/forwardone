@@ -65,13 +65,13 @@ const { minimal = false, links = [] } = Astro.props;
       }
 
       <div class="footer-col footer-col--contact">
-        <h2 class="footer-col__title small">{footer.contact.heading}</h2>
+        <h2 class="footer-col__title small"><a href={href(footer.contact.href)}>{footer.contact.heading}</a></h2>
         <ul class="footer-col__list">
           {
             footer.contact.lines.map((line) => (
               <li>
                 <span class="footer-contact__label">{line.label}</span>
-                <a class="footer-link" href={line.href}>{line.value}</a>
+                <a class="footer-link" href={href(line.href)}>{line.value}</a>
               </li>
             ))
           }
@@ -259,7 +259,8 @@ const { minimal = false, links = [] } = Astro.props;
 
   .footer-legal {
     display: flex;
-    gap: var(--gap);
+    flex-wrap: wrap; /* five links since 2026-12-01: two rows on phones */
+    gap: var(--space-2x) var(--gap);
     margin: 0;
     padding: 0;
     list-style: none;

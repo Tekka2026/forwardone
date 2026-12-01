@@ -2,40 +2,120 @@
 /**
  * Layout for routes whose content is still to be written.
  * Heading, one-line intro and clearly marked TODO blocks.
+ *
+ * Since 2026-12-01 (A0049) a page can also carry what is already known:
+ * `facts` (label and value, as on a team profile), `sections` (imported
+ * text: heading and paragraphs) and `groups` (lists of links, e.g. the
+ * companies on /portfolio; each group gets an anchor from its `id`).
  */
 import Base from '@layouts/Base.astro';
 import { site } from '@content/nav';
+import { href } from '@lib/href';
 import Sentences from '@components/ui/Sentences.astro';
+import type { Block } from '@content/articles';
+import type { StubGroup } from '@content/pages';
 
 interface Props {
   section: string;
   title: string;
   intro: string;
-  todos: string[];
+  todos?: string[];
+  facts?: { label: string; value: string; href?: string }[];
+  sections?: { heading?: string; body: Block[] }[];
+  groups?: StubGroup[];
+  /** Meta description when the intro is empty (imported articles). */
+  description?: string;
 }
-const { title, intro, todos } = Astro.props; // `section` was the mono label (removed 2026-11-16)
+const { title, intro, todos = [], facts = [], sections = [], groups = [], description } = Astro.props; // `section` was the mono label (removed 2026-11-16)
+const external = (h: string) => /^(https?:|mailto:)/.test(h);
 ---
 
-<Base title={`${title} | ${site.name}`} description={intro}>
+<Base title={`${title} | ${site.name}`} description={intro || description || title}>
   <section class="section section--flush">
     <div class="wrap">
       <h1 class="h-section stub__title"><Sentences text={title} reveal /></h1>
-      <p class="lede stub__intro">{intro}</p>
+      {intro && <p class="lede stub__intro">{intro}</p>}
+      {
+        facts.length > 0 && (
+          <dl class="stub__facts">
+            {facts.map((f) => (
+              <div>
+                <dt class="small">{f.label}</dt>
+                <dd class="body">
+                  {f.href ? (
+                    <a href={href(f.href)} target={external(f.href) ? '_blank' : undefined} rel={external(f.href) ? 'noopener noreferrer' : undefined}>{f.value}</a>
+                  ) : (
+                    f.value
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )
+      }
     </div>
   </section>
-  <section class="section">
-    <div class="wrap">
-      <ul class="stub__todos">
-        {
-          todos.map((t) => (
-            <li class="stub__todo">
-              <span class="body">{t}</span>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </section>
+  {
+    sections.map((sec) => (
+      <section class="section">
+        <div class="wrap grid stub__row">
+          {sec.heading && <h2 class="col-3 card-title stub__label">{sec.heading}</h2>}
+          <div class="col-7 start-5 stub__prose">
+            {sec.body.map((b) =>
+              b.t === 'h' ? (
+                <h3 class="card-title">{b.x}</h3>
+              ) : b.t === 'li' ? (
+                <p class="body stub__li">{b.x}</p>
+              ) : b.t === 'quote' ? (
+                <blockquote class="lede">{b.x}</blockquote>
+              ) : (
+                <p class="body">{b.x}</p>
+              ),
+            )}
+          </div>
+        </div>
+      </section>
+    ))
+  }
+  {
+    groups.map((g) => (
+      <section class="section" id={g.id}>
+        <div class="wrap grid stub__row">
+          <h2 class="col-3 card-title stub__label">{g.heading}</h2>
+          <ul class="col-8 start-5 stub__links">
+            {g.items.map((l) => (
+              <li>
+                <a
+                  class="stub__link"
+                  href={href(l.href)}
+                  target={l.external ? '_blank' : undefined}
+                  rel={l.external ? 'noopener noreferrer' : undefined}
+                >
+                  <span class="card-title">{l.label}{l.external && <span aria-hidden="true"> &#8599;</span>}</span>
+                  {l.meta && <span class="small stub__meta">{l.meta}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ))
+  }
+  {
+    todos.length > 0 && (
+      <section class="section">
+        <div class="wrap">
+          <ul class="stub__todos">
+            {todos.map((t) => (
+              <li class="stub__todo">
+                <span class="body">{t}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
 </Base>
 
 <style>
@@ -62,6 +142,64 @@ const { title, intro, todos } = Astro.props; // `section` was the mono label (re
     margin-top: var(--gap-half);
   }
   .stub__todo .label {
+    color: var(--muted);
+  }
+
+  /* Known content (2026-12-01): facts as on a team profile, imported text
+     and link lists in the profile's section rows (label columns 1–3,
+     content from column 5). */
+  .stub__facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+    gap: var(--gap);
+    max-width: var(--col-8);
+    margin: var(--gap-double) 0 0;
+    padding-top: var(--gap);
+    border-top: var(--hairline-w) solid var(--hairline);
+  }
+  .stub__facts dt {
+    color: var(--muted);
+  }
+  .stub__facts dd {
+    margin: var(--space-2x) 0 0;
+  }
+  .stub__label {
+    margin: 0;
+  }
+  .stub__prose > * + * {
+    margin-top: var(--space-4x);
+  }
+  .stub__prose h3 {
+    margin-top: var(--gap-double);
+  }
+  .stub__prose blockquote {
+    margin: var(--gap) 0;
+  }
+  .stub__li {
+    padding-left: var(--space-4x);
+    border-left: var(--hairline-w) solid var(--hairline);
+  }
+  .stub__links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .stub__links li + li {
+    border-top: var(--hairline-w) solid var(--hairline);
+  }
+  .stub__link {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-2x) var(--gap);
+    padding-block: var(--space-4x);
+    text-decoration: none;
+  }
+  .stub__link:hover .card-title {
+    text-decoration: underline;
+  }
+  .stub__meta {
     color: var(--muted);
   }
 </style>

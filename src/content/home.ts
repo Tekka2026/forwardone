@@ -30,11 +30,11 @@ export const hero = {
   sub: {
     text: 'We back Europe’s industrial tech founders early, help them win paying customers, and invest more as they prove themselves.',
   } as { text: string; footnote?: number; after?: string },
-  // Owner, 2026-11-20 (was 'See the track record' → /investors/funds). No
-  // link yet (owner, 2026-11-25, the founders page it went to was dropped):
-  // an empty href renders a plain button; set the pitch link here (A0047).
-  primary: { label: 'Pitch us', href: '' } as Cta,
-  secondary: { label: 'Invest with us', href: '/investors/contact' } as Cta,
+  // Owner, 2026-11-20 (was 'See the track record' → /investors/funds).
+  // Since 2026-12-01 to the Pitch us page (A0049); the form or address on
+  // that page is still to come (A0047).
+  primary: { label: 'Pitch us', href: '/pitch' } as Cta,
+  secondary: { label: 'Invest with us', href: '/investors' } as Cta,
   /**
    * Background film of the black intro (owner, 2026-11-18): muted, looping,
    * autoplaying. For now ASML's brand film (by Wolfstreet), for the
@@ -86,7 +86,7 @@ export const whatWeDo = {
       body: 'Future of compute, robotics, autonomy, manufacturing, dual-use and energy. Benelux, DACH and the Nordics.',
     },
   ],
-  link: { label: 'Our strategy', href: '/strategy' } as Cta,
+  link: { label: 'Our strategy', href: '/approach' } as Cta,
 };
 
 export type CaseStudy = {
@@ -213,7 +213,7 @@ export const caseStudies = {
       ],
     },
   ] as CaseGroup[],
-  cta: { label: 'See all case studies', href: '/portfolio/case-studies' } as Cta,
+  cta: { label: 'See all case studies', href: '/portfolio' } as Cta,
 };
 
 /** Every case study across the Proof rows, for the company pages. */
@@ -265,7 +265,7 @@ export type FounderEntry = {
   /** Company card: "Discover more about <company>" link. Empty = the portfolio overview. */
   href?: string;
 };
-export type FounderClip = { video: string; webm?: string; poster: string; avatar?: string; /** slug of the presenter's team profile (/about/team/<slug>) */ profile?: string; caption: string };
+export type FounderClip = { video: string; webm?: string; poster: string; avatar?: string; /** slug of the presenter's team profile (/team/<slug>) */ profile?: string; caption: string };
 
 const PH = {
   name: '[PLACEHOLDER: founder name]',
@@ -392,7 +392,7 @@ export const trackRecord = {
     label: 'Exits:',
     items: ['Mayht (Sonos)', 'Sensorfact (ABB)', 'Axign (MPS)', 'Aito', 'Nuventura (Lucy Group)'],
   },
-  link: { label: 'Funds & track record', href: '/investors/funds' } as Cta,
+  link: { label: 'Funds & track record', href: '/investors' } as Cta,
 };
 
 export type PlaybookStep = { title: string; line: string };
@@ -414,7 +414,7 @@ export const playbook = {
     { title: 'Repeatable sales', line: 'From founder-led deals to a sales process that scales.' },
     { title: 'Right help, right time', line: 'A young company doesn’t need a CFO yet. We bring in the help each stage needs.' },
   ] as PlaybookStep[],
-  cta: { label: 'How we commercialize', href: '/strategy/playbook' } as Cta,
+  cta: { label: 'How we commercialize', href: '/approach/playbook' } as Cta,
 };
 
 export type Partner = {
@@ -454,7 +454,7 @@ export const partners = {
       quote: '[PLACEHOLDER: quote]',
     },
   ] as Partner[],
-  link: { label: 'Meet the team', href: '/about/team' } as Cta,
+  link: { label: 'Meet the team', href: '/team' } as Cta,
 };
 
 export const fundIII = {
@@ -466,7 +466,7 @@ export const fundIII = {
    * including ABN AMRO Corporate Investments and the European Investment Fund.'
    */
   body: 'Fund III has reached €217M of a €250M hard cap, backed by investors including ABN AMRO Corporate Investments and the European Investment Fund.',
-  cta: { label: 'Contact investor relations', href: '/investors/contact' } as Cta, // owner, 2026-11-23 (was 'Talk to …')
+  cta: { label: 'Contact investor relations', href: '/investors#contact' } as Cta, // owner, 2026-11-23 (was 'Talk to …')
 };
 
 /**
@@ -660,9 +660,9 @@ export const closing = {
   title: 'Serious about performance? So are we.',
   // Owner, 2026-11-23 (was 'Contact investor relations' and 'Founders: pitch
   // us'): the same two buttons as the hero.
-  // No link yet, as the hero's (A0047).
-  primary: { label: 'Pitch us', href: '' } as Cta,
-  secondary: { label: 'Invest with us', href: '/investors/contact' } as Cta,
+  // To the Pitch us page, as the hero's (2026-12-01, A0047/A0049).
+  primary: { label: 'Pitch us', href: '/pitch' } as Cta,
+  secondary: { label: 'Invest with us', href: '/investors' } as Cta,
 };
 
 /** footnotes[0] is ¹, footnotes[1] is ², ... */

@@ -710,10 +710,12 @@ and classes, because the homepage components read their copy from `home.ts`:
   feature title, the Pitch us button, and the pitch email line.
 - Grids follow `.cards`: 2 columns at ≤980px, 1 at ≤640px.
 
-### Team profile (`/about/team/:slug`)
+### Team profile (`/team/:slug`)
 
-`src/pages/about/team/[slug].astro`; copy in `src/content/team.ts`. Owner,
-2026-10-19, after the team pages of Index Ventures.
+`src/pages/team/[slug].astro`; copy in `src/content/team.ts`. Owner,
+2026-10-19, after the team pages of Index Ventures. At `/team/:slug` since
+2026-12-01 (was `/about/team/:slug`, which redirects), with the 19 people of
+the current site (imported, see "Site structure" below).
 
 - Reached from the profile circle on a founders-strip clip (`profile` slug).
 - Hero: a back link "← Team"; the portrait (4:5, columns 1–5) and beside it
@@ -724,6 +726,10 @@ and classes, because the homepage components read their copy from `home.ts`:
   column 5: About (bio paragraphs), Background (period | role and one line,
   hairline rows), Works with (company chips on the 4% tint), On the road
   (their clips, 5:7, muted loop, max 320px wide), Insights (article links).
+- Rows without content are left out (2026-12-01): Background and Works
+  with until supplied. Insights adds the articles whose title names the
+  person; their quote from the current site sits under the bio (lede).
+  A single fact (the imported Focus list) runs the full width.
 - Stacks at 880px and below.
 
 ### The ____ Pitch (`/the-pitch`)
@@ -997,7 +1003,7 @@ CLAUDE.md action A0005).
    states. **Shape** follows the Vercel Geist / vercel.com button; **colours**
    are the site's own (Geist colours deliberately not used, 2026-10-13):
    - Pill shape on every size (`--btn-radius`).
-   - Sizes `.btn--small` (32px, 14px/20px text, header "LP login"), default
+   - Sizes `.btn--small` (32px, 14px/20px text, e.g. the profile links), default
      (40px, 16px/24px) and `.btn--large` (48px, 16px/24px); weight 500;
      padding `--btn-pad-small` / `--btn-pad` / `--btn-pad-large`.
    - `.btn`: `--accent` fill, 1px `--fg` border. `.btn--ghost`: transparent
@@ -1029,11 +1035,45 @@ font's default underline is too heavy.
 ## 8. Navigation
 
 The primary navigation is a bar that floats at the bottom of the viewport
-(`src/components/Nav.astro`), not a top header. The logo and one small
-button sit in a plain strip at the top of the page
-(`src/components/Header.astro`): LP login (outlined, opens the LP portal in
-a new tab, ↗). Pitch us was a button there too; removed by the owner on
-2026-11-20, as the hero's first button is now Pitch us.
+(`src/components/Nav.astro`), not a top header. The logo sits alone in a
+plain strip at the top of the page (`src/components/Header.astro`). LP
+login was a small outlined button there until 2026-12-01; it moved to the
+Investors column of the menu and the footer, as on Index Ventures and
+Kleiner Perkins (A0049). Pitch us was a button there too; removed by the
+owner on 2026-11-20, as the hero's first button is now Pitch us.
+
+### Site structure (owner, 2026-12-01, A0049)
+
+After comparing forward.one, Index Ventures, Lux Capital, Highland Europe
+and Kleiner Perkins. Menu and footer columns (`primaryNav`, nav.ts):
+
+| Section | Page | In the menu |
+|---|---|---|
+| Portfolio | `/portfolio`: current companies and exits, one row per company (sector · country) | Current companies, Exits (anchors) |
+| Team | `/team`: Investment team, Operations, Venture partners | the three groups (anchors), Careers ↗ (careers.forward.one) |
+| Approach | `/approach` (was Strategy and About), `/approach/playbook` (the one Playbook, with the Guides) | The Playbook |
+| Insights | `/insights`: Perspectives, Announcements, Guides | the three types (anchors), Events, Media kit |
+| Investors | `/investors`: funds, Fund III, investor relations (anchor `#contact`) | LP login ↗, Disclosures (SFDR) |
+
+- Menu items never repeat their section page; a section without children
+  shows no accordion (Nav.astro, Footer.astro).
+- Beside the menu: `/pitch` (both Pitch us buttons), `/contact` (the
+  footer's Contact heading links there; its first line is Founders → Pitch
+  us), `/events`, `/media-kit`; legal row Privacy, Cookies, Terms of use,
+  Disclaimer, Disclosures (wraps to two rows on phones).
+- Collections, imported from the current site with
+  `scripts/import-forward-one.py` into `src/content/archive/`:
+  `/portfolio/:slug` (32 companies, `companies.ts`), `/team/:slug` (19
+  people plus the placeholder profile, `team.ts`), `/insights/:slug` (41
+  articles, `articles.ts`). Every old address redirects (`redirects.mjs`):
+  the current site's (`/news/:slug`, `/portfolio-companies/:slug`,
+  `/team-member/:slug`, `/venture-partners/:slug`, `/about-us`, `/sfdr`, …)
+  and this site's earlier ones (`/strategy/…`, `/about/…`, `/insights/news/…`).
+- These pages use the stub layout (`src/layouts/Stub.astro`): H1 and lede,
+  then, when known, facts (label over value on a hairline, like a team
+  profile), text sections and link lists in the profile's rows (label in
+  columns 1–3, content from column 5; link rows with hairlines between,
+  meta right-aligned in `--muted`), and last the dashed TODO blocks.
 
 ### Logo: FORWARD ↔ FWD (owner, 2026-11-16)
 
@@ -1122,8 +1162,8 @@ a new tab, ↗). Pitch us was a button there too; removed by the owner on
   bar and the bar's dark text colour on the white (inverse) bar. The `_` cursor shows only while text is being
   typed or erased. Copy lives in `src/content/nav.ts` (`navGreeting`).
 - Open: the panel expands upward from the bar in `--nav-bg-open` (#000000)
-  with the section columns (accordions on mobile). LP login is also reached via
-  the Investors column; LP login is a button in the top strip. The
+  with the section columns (accordions on mobile). LP login is reached via
+  the Investors column (and the footer). The
   page behind is pushed back 3% (scale 0.97) from the centre of the visible
   viewport, covered by an 80% white layer and made inert. Opening and closing
   use the same fluid, snappy motion (420ms, ease-out). The panel never fades:
@@ -1324,6 +1364,7 @@ redefine any token or class from this file elsewhere.
 | Shared UI | `src/components/ui/` (Button, Logo, Footnote, Placeholder) |
 | Homepage sections | `src/components/home/`, composed in `src/pages/index.astro` |
 | Copy and numbers | `src/content/home.ts`, `src/content/nav.ts`, `src/content/pages.ts` |
+| Companies, people, articles (imported from www.forward.one) | `src/content/companies.ts`, `src/content/team.ts`, `src/content/articles.ts`, data in `src/content/archive/*.json` (`scripts/import-forward-one.py`) |
 | Legacy redirects | `src/content/redirects.mjs` |
 | Internal links | always through `href()` from `src/lib/href.ts` so the base path is applied |
 | Brand guidelines (`/brand`) | Separate template with its own layout (`src/layouts/Brand.astro`) and stylesheet (`css/brand.css`); it does not use the tokens in this file. Content in `src/content/brand/`, see its `README.md` |

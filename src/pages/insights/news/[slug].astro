@@ -1,21 +1,14 @@
 ---
-/**
- * Article pages. Paths come from the featured articles on the homepage until
- * the news collection is migrated. /news/:slug redirects here.
- */
-import Stub from '@layouts/Stub.astro';
-import { insights } from '@content/home';
+/** Earlier address of the articles on this site (/insights/news/:slug, until 2026-12-01) → /insights/:slug. */
+import Redirect from '@layouts/Redirect.astro';
+import { articles } from '@content/articles';
+import { prefixRedirects } from '@content/redirects.mjs';
 
 export function getStaticPaths() {
-  return insights.articles.map((a) => ({ params: { slug: a.slug }, props: { article: a } }));
+  return articles.map((a) => ({ params: { slug: a.slug } }));
 }
 
-const { article } = Astro.props;
+const { slug } = Astro.params;
 ---
 
-<Stub
-  section="News"
-  title={article.title}
-  intro={article.intro}
-  todos={['Migrate article body, category and date from the current site']}
-/>
+<Redirect to={`${prefixRedirects['/insights/news/']}${slug}`} />

@@ -1,11 +1,11 @@
 ---
-/** Legacy /news/:slug → /insights/news/:slug for the known articles. */
+/** The current site's article addresses (/news/:slug) → /insights/:slug. */
 import Redirect from '@layouts/Redirect.astro';
-import { insights } from '@content/home';
+import { articles } from '@content/articles';
 import { prefixRedirects } from '@content/redirects.mjs';
 
 export function getStaticPaths() {
-  return insights.articles.map((a) => ({ params: { slug: a.slug } }));
+  return articles.map((a) => ({ params: { slug: a.slug } }));
 }
 
 const { slug } = Astro.params;

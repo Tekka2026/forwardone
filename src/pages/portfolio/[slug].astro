@@ -1,21 +1,50 @@
 ---
 /**
- * Company pages. Paths come from the case studies on the homepage until the
- * portfolio collection is migrated. /portfolio-companies/:slug redirects here.
+ * Company pages (2026-12-01, A0049): every company in src/content/companies.ts.
+ * Facts and texts come from the current site's company pages; articles
+ * whose title names the company are listed under Insights.
+ * /portfolio-companies/:slug (the current site's address) redirects here.
  */
 import Stub from '@layouts/Stub.astro';
-import { allCaseStudies } from '@content/home';
+import { companies } from '@content/companies';
+import { articlesAbout } from '@content/articles';
 
 export function getStaticPaths() {
-  return allCaseStudies.map((c) => ({ params: { slug: c.slug }, props: { company: c } }));
+  return companies.map((c) => ({ params: { slug: c.slug }, props: { company: c } }));
 }
 
-const { company } = Astro.props;
+const { company: c } = Astro.props;
+// "Optics11" must not pick up the articles about "Optics11 Life".
+const longer = companies.filter((o) => o.slug !== c.slug && o.name.toLowerCase().startsWith(c.name.toLowerCase())).map((o) => o.name);
+const related = articlesAbout(c.name, longer);
+
+const facts = [
+  { label: 'Status', value: c.status === 'exit' ? 'Exit' : 'Current' },
+  { label: 'Sector', value: c.sectors.join(', ') },
+  { label: 'Country', value: c.country },
+  ...c.facts.map((f) => ({ label: f.label === 'Forward.one entry point' ? 'FORWARD.one entry point' : f.label, value: f.value })),
+  ...(c.outcome ? [{ label: 'Outcome', value: c.outcome }] : []),
+  ...(c.website ? [{ label: 'Website', value: c.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), href: c.website }] : []),
+];
+
+const todos = [
+  'Logo and imagery',
+  'Founders',
+  'FORWARD.one partner on the board',
+  'Fund',
+  ...(c.sections.length ? [] : ['Company story: The Challenge, FORWARD.one involvement, Results']),
+];
 ---
 
 <Stub
   section="Portfolio"
-  title={company.name}
-  intro={company.outcome}
-  todos={['Company profile (migrate from current /portfolio-companies page)', 'Outcome metric: ' + company.metric, 'Logo and imagery']}
+  title={c.name}
+  intro={c.line}
+  facts={facts}
+  sections={c.sections}
+  groups={[
+    ...(related.length ? [{ heading: 'Insights', items: related.map((a) => ({ label: a.title, href: `/insights/${a.slug}`, meta: a.date })) }] : []),
+    { heading: 'Portfolio', items: [{ label: 'All companies', href: '/portfolio' }] },
+  ]}
+  todos={todos}
 />

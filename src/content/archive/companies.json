@@ -1,0 +1,1880 @@
+[
+ {
+  "slug": "addoptics",
+  "name": "Addoptics",
+  "line": "Industrializing prescription optics for smart eyewear.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2016"
+   },
+   {
+    "label": "Tech",
+    "value": "Advanced Optics"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Early-stage investor, scaled through growth rounds"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Delft, The Netherlands"
+   }
+  ],
+  "website": "https://www.addoptics.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Smart glasses will not scale unless they work for the billions of people who need vision correction. Yet traditional optical manufacturing is slow, wasteful, and fundamentally incompatible with the thin, lightweight form factors required for AR and XR devices."
+     },
+     {
+      "t": "p",
+      "x": "Conventional subtractive lens grinding removes up to 80% of the starting material, produces microplastic waste, and makes it nearly impossible to integrate waveguides and electronics without adding bulk or fragility. Vision correction has become a structural bottleneck in the smart eyewear value chain."
+     },
+     {
+      "t": "p",
+      "x": "AddOptics was built to remove that bottleneck."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in AddOptics because it delivers a scalable, defensible manufacturing breakthrough at the intersection of optics, hardware, and next-generation computing. The company solves a real industrial constraint: how to integrate prescription lenses, waveguides, and electronics into a single, durable optical component, at production speed."
+     },
+     {
+      "t": "p",
+      "x": "AddOptics’ proprietary monolithic casting process encapsulates optical and electronic elements directly within the lens, creating a rugged, single-piece structure suitable for real-world use. Combined with 3D printing, this approach reduces lead times by up to 10×, while maintaining mass-production quality."
+     },
+     {
+      "t": "p",
+      "x": "This aligns precisely with our deeptech strategy: hardware-led innovation, protected by process IP, with clear pull from global OEMs. Beyond capital, we support AddOptics with industrial scaling, commercialization strategy, and positioning within the emerging smart eyewear supply chain."
+     },
+     {
+      "t": "p",
+      "x": "Every hardware platform is constrained by its hardest component. In smart eyewear, that component is optics. AddOptics turns vision correction from a bottleneck into an industrial process, unlocking scale, sustainability, and real-world adoption."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "AddOptics is redefining how optical components are designed and manufactured:"
+     },
+     {
+      "t": "li",
+      "x": "Enables thin, lightweight prescription smart lenses, removing a major adoption barrier for AR and XR devices."
+     },
+     {
+      "t": "li",
+      "x": "Up to 10× faster development cycles compared to traditional lens manufacturing, accelerating time-to-market for hardware platforms."
+     },
+     {
+      "t": "li",
+      "x": "Monolithic lens architecture that protects embedded waveguides and electronics, improving durability and field reliability."
+     },
+     {
+      "t": "li",
+      "x": "Material- and water-efficient production, replacing wasteful subtractive grinding with additive and casting-based processes that significantly reduce microplastic waste."
+     },
+     {
+      "t": "p",
+      "x": "As smart glasses evolve into a primary computing interface, AddOptics is building the optical foundation that makes scale possible."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "alixlabs",
+  "name": "AlixLabs",
+  "line": "From lab breakthrough to next-gen fab process.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2019"
+   },
+   {
+    "label": "Tech",
+    "value": "Semiconductors"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Seed (continued in Series A)"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Lund, Sweden"
+   }
+  ],
+  "website": "https://www.alixlabs.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Advanced chips keep shrinking, while costs, complexity, and energy use grow even faster. EUV and multi-patterning have become the choke points of Moore’s Law, pushing fabs into trillion-euro capex while every new node gets harder to justify."
+     },
+     {
+      "t": "p",
+      "x": "AlixLabs set out to rewrite this equation with Atomic Layer Etch Pitch Splitting (APS™): a breakthrough ALE process that delivers ultra-fine patterns without piling on costly EUV steps and multi-patterning complexity."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We backed AlixLabs at seed when APS was a lab-scale demonstration and the industry still treated ALE pitch splitting as a curiosity. We invested to help the team prove their process on real wafers, under real fab constraints, and build a business around it."
+     },
+     {
+      "t": "p",
+      "x": "Since then, we’ve continued with additional capital in the Series A and support at board level. Arjan Göbel represents FORWARD.one on the board, bringing hardware and semicon equipment expertise into every strategic decision, from beta-tool roadmap to OEM engagement. We were chosen by CEO Jonas Sundqvist specifically for that hardware experience, and we use it to keep the company focused on one thing: getting APS adopted in high-volume manufacturing."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Turning a scientific accident into a new scaling path:"
+     },
+     {
+      "t": "li",
+      "x": "€14.1M Series A led by Navigare Ventures, Industrifonden, and FORWARD.one to push APS from validation into industrial reality and accelerate beta testing."
+     },
+     {
+      "t": "li",
+      "x": "SEK 40M seed round backed by Navigare Ventures, Industrifonden, and FORWARD.one to industrialize APS as an energy-efficient alternative to EUV-heavy patterning. From lab demo to 300 mm wafers: APS demonstrated on industry-leading 300 mm wafers at UMC, doubling fin density without EUV and confirming robustness across tools and fabs. Stronger IP position: multiple patents granted across Europe, the US, and Asia covering APS and key ALE innovations, securing freedom to operate and licensing potential."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dab",
+  "name": "DAB.bio",
+  "line": "Making fermentation industrially competitive.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2018"
+   },
+   {
+    "label": "Tech",
+    "value": "Industrial Biotechnology"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Early-stage investor, active through scale-up"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Delft, The Netherlands"
+   }
+  ],
+  "website": "https://dab.bio/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Fermentation is the backbone of the bio-based economy. From food and cosmetics to chemicals and materials, it underpins many of the products we use every day. Yet despite major advances in synthetic biology, manufacturing cost remains the biggest barrier to large-scale adoption of bio-based alternatives to fossil-derived chemicals."
+     },
+     {
+      "t": "p",
+      "x": "Traditional batch fermentation is slow, additive-heavy, and capital-intensive. Yield losses, downstream separation costs, and process inefficiencies prevent many promising bio-routes from ever becoming commercially viable."
+     },
+     {
+      "t": "p",
+      "x": "DAB.bio was founded to remove this bottleneck."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in DAB.bio because it delivers a step-change in fermentation economics, not a marginal improvement. Its patented FAST platform (Fermentation Accelerated by Separation Technology) enables continuous fermentation by integrating separation directly into the process. This dramatically increases productivity while cutting costs by 20–50% or more."
+     },
+     {
+      "t": "p",
+      "x": "This directly aligns with our Climate Tech strategy: enabling scalable, cost-competitive alternatives to fossil-based production. DAB.bio stands out through its smart integration of proven technologies into a compact, industrially deployable system, rooted in world-class research from TU Delft."
+     },
+     {
+      "t": "p",
+      "x": "Beyond capital, we have supported DAB.bio hands-on, from hiring and governance to follow-on financing, backing the team as it scaled from lab validation to industrial deployment."
+     },
+     {
+      "t": "p",
+      "x": "The bio-economy only scales when manufacturing costs collapse. DAB.bio attacks the hardest part of the value chain; production, with engineering discipline and industrial realism. This is how climate tech moves from promise to profit."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "DAB.bio is turning fermentation from a cost center into a competitive advantage:"
+     },
+     {
+      "t": "li",
+      "x": "Breakthrough cost reductions in fermentation, unlocking large-scale deployment of bio-based chemicals."
+     },
+     {
+      "t": "li",
+      "x": "Continuous fermentation capability, reducing reliance on additives and improving yield and efficiency."
+     },
+     {
+      "t": "li",
+      "x": "Strong commercial momentum, with revenue growing more than 2× year-on-year, driven by development agreements with leading chemicals and bio-manufacturing companies."
+     },
+     {
+      "t": "li",
+      "x": "Material climate impact, enabling replacement of fossil-derived inputs across multiple high-volume industries."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "driveblocks",
+  "name": "driveblocks",
+  "line": "Making off-road autonomy reliable.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2023"
+   },
+   {
+    "label": "Tech",
+    "value": "Autonomous Systems"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Lead investor at seed"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Munich, Germany"
+   }
+  ],
+  "website": "https://www.driveblocks.ai/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Autonomy works in controlled environments. However, it fails in the real world."
+     },
+     {
+      "t": "p",
+      "x": "Off-road industries like agriculture, construction, mining, and defense, operate in unstructured, unpredictable terrain. Edge cases are the norm. Reliable perception, real-time AI deployment on edge devices, and safety-critical software certification remain the key bottlenecks preventing large-scale adoption."
+     },
+     {
+      "t": "p",
+      "x": "Labor shortages and operational pressure are accelerating demand. But without robust perception and compute efficiency, autonomy cannot scale."
+     },
+     {
+      "t": "p",
+      "x": "driveblocks was founded to solve this constraint."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We led the seed round because driveblocks address the hardest problem in off-road automation: perception that works everywhere."
+     },
+     {
+      "t": "p",
+      "x": "The team has developed an environment-agnostic foundational AI model, trained on cross-vertical data and multiple sensor modalities. It runs as a lean architecture on ruggedized, off-the-shelf certified hardware. This reduces compute load, power consumption, and system complexity. By operating across agriculture, construction, mining, and defense, the model learns from diverse edge cases and becomes more robust with every deployment."
+     },
+     {
+      "t": "p",
+      "x": "This fits squarely within our deeptech thesis: hardware-software integration at the edge, industrial AI with real deployment pull, and defensible technical architecture. We support driveblocks with capital and guidance on dual go-to-market strategy; balancing defense applications with commercial OEM partnerships, and with building out its first commercial leadership hires."
+     },
+     {
+      "t": "p",
+      "x": "Automation is inevitable. Reliability is not. The winners in autonomy will be those who solve perception under pressure in all kinds of environments. driveblocks builds the AI infrastructure for machines that feed, build, and protect our world."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Driveblocks is building long-term autonomy infrastructure:"
+     },
+     {
+      "t": "li",
+      "x": "Partnerships with leading OEMs and system integrators across agriculture, construction, mining, and defense."
+     },
+     {
+      "t": "li",
+      "x": "Production-oriented deployments, focused on durable integration rather than short-term pilots."
+     },
+     {
+      "t": "li",
+      "x": "Advanced multi-modal perception stack, optimized for harsh, safety-critical environments."
+     },
+     {
+      "t": "li",
+      "x": "Active negotiations for multi-year agreements with major industrial OEMs, reflecting strong commercial validation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "edmund",
+  "name": "Edmund",
+  "line": "From machine data to real-time decisions on the shop floor.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2024"
+   },
+   {
+    "label": "Tech",
+    "value": "Industrial AI, Factory Automation, Manufacturing Software"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Seed"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Czech Republic"
+   }
+  ],
+  "website": "https://www.edmundai.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Factories are data-rich and insight-poor."
+     },
+     {
+      "t": "p",
+      "x": "Modern production lines generate vast amounts of data from PLCs, sensors, and connected systems. Yet when something breaks, operators still rely on manual troubleshooting, fragmented documentation, and deep industry knowledge."
+     },
+     {
+      "t": "p",
+      "x": "Downtime is expensive and diagnosing root causes is slow. Moreover, preventing issues before they happen still remains the exception."
+     },
+     {
+      "t": "p",
+      "x": "The result: lost production hours, inefficiency, and underutilized assets across European manufacturing."
+     },
+     {
+      "t": "p",
+      "x": "Edmund was built to change that."
+     },
+     {
+      "t": "p",
+      "x": "For the first time, machines can be understood in real time. Edmund enables operators to interact directly with their machines, turning complex systems into something you can actually work with."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Edmund because it solves a fundamental industrial problem: turning machine data into actionable insight at the moment it matters. At the same, it is strengthening Europe’s manufacturing base where every second of downtime has immediate economic impact."
+     },
+     {
+      "t": "p",
+      "x": "What sets Edmund apart is its direct integration with PLC systems. It connects at the source, linking real-time machine data with schematics, documentation, and operational history."
+     },
+     {
+      "t": "p",
+      "x": "That integration is the edge. It enables something the industry has been missing: the ability to interact with machines in a natural, intuitive way. Operators can finally “talk” to their systems and get answers grounded in real operational data."
+     },
+     {
+      "t": "p",
+      "x": "This aligns directly with our Industrial Tech thesis: software deeply embedded in physical operations, driving measurable performance improvements."
+     },
+     {
+      "t": "p",
+      "x": "We led the seed round and supported Edmund in scaling its commercial execution, expanding from Central and Eastern Europe into the DACH region, and positioning the platform as critical infrastructure for next-generation manufacturing."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "li",
+      "x": "Edmund is turning factory-floor data into faster diagnostics and dramatically lower downtime: up to 80% of manufacturing downtime is spent identifying root causes rather than fixing them. Edmund reduces this analysis phase by up to 90%, cutting troubleshooting from hours or days to minutes."
+     },
+     {
+      "t": "li",
+      "x": "At Amcor Flexibles, Edmund's platform reduced average repair times by 26% across Allstein printing lines and cutting machines, saving approximately 440 man-hours annually per factory. This approach delivers measurable impact: 36.75 hours of maintenance time saved per month, 10 hours of downtime avoided per month, and €190,800 in total annual cost savings per factory."
+     },
+     {
+      "t": "li",
+      "x": "In public case studies, the platform has helped surface likely causes of recurring machine issues in minutes, giving operators a practical way to reduce downtime and move from reactive troubleshooting to more proactive maintenance."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "exr-obotics",
+  "name": "ExRobotics",
+  "line": "From hazardous inspections to autonomous industrial standard.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2017"
+   },
+   {
+    "label": "Tech",
+    "value": "Industrial Robotics"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "2025 (growth round lead)"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Delft, The Netherlands"
+   }
+  ],
+  "website": "https://www.exrobotics.global",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Industrial sites don’t tolerate failure. Oil, gas, and chemical facilities operate in hazardous environments where explosive gases, extreme conditions, and strict safety protocols make routine inspection difficult, expensive, and dangerous."
+     },
+     {
+      "t": "p",
+      "x": "Most inspections are still manual. That means limited frequency, high operational cost, and exposure of personnel to risk. At the same time, regulatory pressure is rising. Methane emissions must be monitored continuously. Downtime is unacceptable. Safety margins are tightening."
+     },
+     {
+      "t": "p",
+      "x": "The industry needs a new standard: continuous, autonomous inspection that works in certified hazardous environments."
+     },
+     {
+      "t": "p",
+      "x": "ExRobotics was built to deliver exactly that."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in ExRobotics because it already operates where most robotics companies stop: in real, certified industrial environments with paying customers and repeat deployments."
+     },
+     {
+      "t": "p",
+      "x": "The company combines deep certification expertise (EX environments), robust hardware, and a growing software layer into a Robot-as-a-Service (RaaS) model that aligns directly with customer operations. That combination fits our thesis: industrial technology that converts complexity into measurable performance."
+     },
+     {
+      "t": "p",
+      "x": "We led the growth round to accelerate global deployment, expand software capabilities, and scale manufacturing. Beyond capital, we support ExRobotics in sharpening its commercialization strategy, scaling international rollout, and building a category-defining position in autonomous industrial inspection."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "ExRobotics is already proving that autonomous inspection works under real industrial pressure:"
+     },
+     {
+      "t": "li",
+      "x": "Over 100 successful deployments of Ex-certified autonomous inspection robots across oil, gas, chemical and LNG facilities worldwide, operating in tropical, desert and arctic environments."
+     },
+     {
+      "t": "li",
+      "x": "Robots already used by major operators including Shell, Repsol and Pluspetrol for refinery, chemical plant and offshore platform inspections.​"
+     },
+     {
+      "t": "li",
+      "x": "ExR‑2 robots perform automated methane‑detection rounds multiple times per day, detecting leaks, carrying out safety checks and collecting real‑time data to help operators prevent downtime and reduce emissions.​​"
+     },
+     {
+      "t": "li",
+      "x": "Demonstrated capital efficiency with the company already reaching (near) cash‑flow break‑even while scaling Robot‑as‑a‑Service fleets globally.​"
+     },
+     {
+      "t": "p",
+      "x": "ExRobotics turns safety, emissions, and uptime into continuous, measurable performance."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fibersail",
+  "name": "Portfolio",
+  "line": "Insights , Proof , and Stories from Europe’s Performance- Engineered VC",
+  "facts": [],
+  "website": "",
+  "sections": []
+ },
+ {
+  "slug": "fizyr",
+  "name": "Fizyr",
+  "line": "Teaching robots to see, understand, and perform.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2016"
+   },
+   {
+    "label": "Tech",
+    "value": "Robotics"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Early growth-stage investor"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Delft, The Netherlands"
+   }
+  ],
+  "website": "https://fizyr.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Warehouse automation breaks down where variability begins. Randomly stacked items, changing SKUs, reflective surfaces, deformable objects, these realities still force humans back into the loop. Traditional vision systems struggle with real-world complexity, making reliable robotic picking one of the hardest problems in logistics automation."
+     },
+     {
+      "t": "p",
+      "x": "As labor shortages intensify and e-commerce volumes grow, manual handling has become a structural bottleneck. Fizyr was founded to remove that constraint by giving robots true visual understanding, not scripted detection, but perception that works in production."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Fizyr because it addresses a core industrial automation problem: enabling robots to reliably operate in fast-changing, unstructured environments. Fizyr sits exactly where we like to invest, at the intersection of deep AI software and industrial robotics, with a clear path to scale through integrators and OEMs."
+     },
+     {
+      "t": "p",
+      "x": "What sets Fizyr apart is its hardware-agnostic, open platform approach. Fizyr OS integrates across robots, cameras, grippers, and cells via open APIs, allowing system integrators to deploy best-in-class vision without being locked into proprietary stacks."
+     },
+     {
+      "t": "p",
+      "x": "Beyond capital, we support Fizyr in scaling commercialization, strengthening partnerships with leading robotics and system integration players, and positioning its software as critical infrastructure for next-generation warehouse automation."
+     },
+     {
+      "t": "p",
+      "x": "Automation only scales when machines can handle reality. Fizyr delivers perception software that works under industrial pressure. By removing vision as the bottleneck, Fizyr accelerates the shift from manual handling to fully automated logistics."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Fizyr has established itself as a key enabler of industrial-scale robotic picking:"
+     },
+     {
+      "t": "li",
+      "x": "Production deployments at major logistics and automation players, validating performance beyond pilots and demos."
+     },
+     {
+      "t": "li",
+      "x": "High picking accuracy in real-world conditions, handling SKU variability, clutter, and difficult objects where legacy vision systems fail."
+     },
+     {
+      "t": "li",
+      "x": "Growing recurring software revenue, driven by license-based deployments through integrators and automation partners."
+     },
+     {
+      "t": "li",
+      "x": "Improved efficiency and labor safety, reducing manual handling while enabling scalable automation in e-commerce, retail, and logistics operations."
+     },
+     {
+      "t": "p",
+      "x": "Fizyr turns robotic arms into reliable workers on the warehouse floor."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "helin",
+  "name": "Helin",
+  "line": "Turning industrial assets into real-time intelligence.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2017"
+   },
+   {
+    "label": "Tech",
+    "value": "Industrial Edge Computing"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Growth-stage investor"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Rijswijk, The Netherlands"
+   }
+  ],
+  "website": "https://www.helindata.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Industrial assets at sea and in remote energy environments generate vast amounts of data, but most of it never becomes actionable. Connectivity is limited, latency is costly, and sending raw data to the cloud is often impractical, insecure, or impossible. As a result, operators run complex, capital-intensive assets with delayed insights, fragmented systems, and limited ability to deploy AI where it matters most: on site."
+     },
+     {
+      "t": "p",
+      "x": "Helin was built to close that gap. The company set out to make real-time intelligence available at the industrial edge. Reliably, securely, and at scale."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Helin to scale a mission-critical industrial data platform that enables operators to digitize, optimize, and decarbonize complex assets. Helin fits squarely within our Industrial Tech and Climate focus: deep infrastructure software, embedded in real operations, with clear commercial pull."
+     },
+     {
+      "t": "p",
+      "x": "What stood out was Helin’s full-stack approach. Hardware, software, connectivity, and remote management are delivered as one integrated platform, allowing customers to deploy edge AI quickly without rebuilding their IT architecture. This is operational infrastructure."
+     },
+     {
+      "t": "p",
+      "x": "Beyond capital, we support Helin in sharpening its commercialization strategy, scaling enterprise deployments, and expanding across maritime, offshore, and energy markets where performance, safety, and efficiency are non-negotiable."
+     },
+     {
+      "t": "p",
+      "x": "Helin operates where performance is visible and failure is expensive. By bringing AI and intelligence directly to the edge, the company enables industrial operators to act faster, safer, and cleaner, without waiting for the cloud. This is industrial digitization built for real-world operations."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Helin is already delivering measurable impact across some of the world’s most demanding industrial environments:"
+     },
+     {
+      "t": "li",
+      "x": "Trusted by global operators including Boskalis, Shell, BP, Maersk Drilling, Noble Corp, Stena, and Sunrock, a strong signal of mission-critical adoption and sticky enterprise traction."
+     },
+     {
+      "t": "li",
+      "x": "Proven efficiency and sustainability gains, with customers using Helin’s real-time edge intelligence to reduce fuel consumption, improve asset utilization, and lower emissions in offshore operations."
+     },
+     {
+      "t": "li",
+      "x": "Safety and performance improvements across maritime and renewable energy assets through on-site AI applications that operate independently of continuous cloud connectivity."
+     },
+     {
+      "t": "li",
+      "x": "Scalable platform economics, enabling customers to roll out edge intelligence across fleets and asset portfolios without custom integration or fragmented tooling."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "https-www-forward-one-portfolio",
+  "name": "Stealth",
+  "line": "Working on defining the next era of fusion energy.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2026"
+   },
+   {
+    "label": "Tech",
+    "value": "Energy Technology"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Pre seed"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Munich, Bavaria"
+   }
+  ],
+  "website": "",
+  "sections": []
+ },
+ {
+  "slug": "keiron",
+  "name": "Portfolio",
+  "line": "Insights , Proof , and Stories from Europe’s Performance- Engineered VC",
+  "facts": [],
+  "website": "",
+  "sections": []
+ },
+ {
+  "slug": "lute",
+  "name": "Lute",
+  "line": "Building touch-powered physical intelligence for the real world.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2026"
+   },
+   {
+    "label": "Tech",
+    "value": "Physical AI"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Seed"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Warsaw, Poland"
+   }
+  ],
+  "website": "https://www.lute.one",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Picking something up takes more than sight. You need to know how hard to grip, and when it starts to slip."
+     },
+     {
+      "t": "p",
+      "x": "Most robots don't have that. They learn mainly from what they see, and vision says little about contact: how firmly an item is held, or how soft or fragile it is. That makes it hard for robots to work reliably on real sites."
+     },
+     {
+      "t": "p",
+      "x": "Lute is a physical AI company building foundation models that give robots a sense of touch."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Lute because robot hardware now costs a fraction of what it did in 2020, and the remaining obstacle is making robots reliable on real sites. That's where Lute starts."
+     },
+     {
+      "t": "p",
+      "x": "It co-designed compact, elastomer-based tactile sensors with a partner and built them into a portable setup that collects touch-rich data at scale. Lute uses that data to build foundation models trained on touch as well as vision, and its software runs on hardware from different robot makers."
+     },
+     {
+      "t": "p",
+      "x": "It's a strong fit with our physical AI focus: a European team, building in Europe and starting with European customers. And customers are already coming to Lute, rather than the other way round."
+     },
+     {
+      "t": "p",
+      "x": "Founders Paweł Budzianowski (CEO) and Krzysztof Walas (CTO) combine two things this business needs and rarely gets together: experience taking AI from research to paying enterprise customers, and deep robotics credibility with European industrial buyers."
+     },
+     {
+      "t": "p",
+      "x": "Paweł previously co-founded K-Scale Labs and led the ML team at PolyAI. Krzysztof is a former associate professor at Poznań University of Technology, where he worked on tactile sensing and dexterous manipulation."
+     },
+     {
+      "t": "p",
+      "x": "Beyond capital, we can share what we’ve learned from companies in adjacent areas of robotics, from market knowledge to introductions through our expert networks."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Lute builds in two layers."
+     },
+     {
+      "t": "p",
+      "x": "Vision comes first, supported by remote operators. The robots run unattended around 90% of the time."
+     },
+     {
+      "t": "p",
+      "x": "Touch sits on top. Lute co-designed compact, elastomer-based tactile sensors with a partner and built them into a portable setup that collects touch-rich data at scale."
+     },
+     {
+      "t": "p",
+      "x": "Lute uses that data to build foundation models trained on touch as well as vision. Its first video-action model, Lute-0, matched Pi0.5 on dexterous tasks with about a tenth of the pre-training data."
+     },
+     {
+      "t": "p",
+      "x": "Lute is early, but it's already working on real sites in retail, warehouses and 3PL Logistics:"
+     },
+     {
+      "t": "li",
+      "x": "Live in ten months: deployed at Europe's largest automotive retail distributor, with models also working in hospital corridors and on-site with some of the world's largest retailers."
+     },
+     {
+      "t": "li",
+      "x": "$20M pre-seed and seed: co-led by OTB Ventures and FORWARD.one."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "nuventura",
+  "name": "Nuventura",
+  "line": "Eliminating SF₆ from the electricity grid.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2017"
+   },
+   {
+    "label": "Tech",
+    "value": "Climate Tech"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Series A investor"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Berlin, Germany"
+   }
+  ],
+  "website": "https://www.nuventura.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Modern electricity grids still rely on SF₆, the most potent greenhouse gas known, to insulate medium-voltage switchgear. Despite its catastrophic climate impact, SF₆ has remained entrenched for decades due to a lack of viable alternatives that meet reliability, safety, and performance standards."
+     },
+     {
+      "t": "p",
+      "x": "That status quo is no longer acceptable. Regulatory pressure is rising, utilities are under decarbonization mandates, and grid expansion is accelerating to support electrification. Yet replacing SF₆ requires more than compliance, it demands industrial-grade technology that utilities trust."
+     },
+     {
+      "t": "p",
+      "x": "Nuventura was founded to deliver exactly that."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Nuventura because it brings radical innovation to one of the most conservative corners of the energy system. Its SF₆-free gas-insulated switchgear replaces SF₆ with dry air. This eliminates emissions without compromising performance, footprint, or reliability."
+     },
+     {
+      "t": "p",
+      "x": "Shortly after we signed our term sheet, the European SF₆ ban for medium-voltage switchgear below 24 kV was formally announced, effective from 2026. This regulatory shift validated both the timing and the scale of the opportunity."
+     },
+     {
+      "t": "p",
+      "x": "Nuventura fits squarely within our Climate Tech and industrial hardware focus: deep engineering, certified infrastructure products, and a clear path to market pull. Beyond capital, we support the team in scaling manufacturing, navigating utility procurement cycles, and accelerating commercialization in a rapidly changing regulatory landscape."
+     },
+     {
+      "t": "p",
+      "x": "Climate impact matters most where infrastructure lasts decades. By removing SF₆ from the grid, Nuventura tackles emissions at their source permanently. This is what real energy transition looks like: compliant, scalable, and engineered for utility reality."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Nuventura is establishing itself as a credible alternative to SF₆-based infrastructure:"
+     },
+     {
+      "t": "li",
+      "x": "SF₆-free GIS solutions for 24 kV and 36 kV, ready for deployment in modern medium-voltage grids."
+     },
+     {
+      "t": "li",
+      "x": "Strong commercial momentum, with revenue growing more than 2× year-on-year, driven by increasing regulatory urgency and utility adoption."
+     },
+     {
+      "t": "li",
+      "x": "Material climate impact, eliminating a greenhouse gas with a global warming potential over 23,000× that of CO₂."
+     },
+     {
+      "t": "li",
+      "x": "Utility-grade design and certification, enabling adoption in safety-critical grid infrastructure rather than pilot-only environments."
+     },
+     {
+      "t": "p",
+      "x": "Nuventura proves that climate-positive infrastructure can also be industrially superior."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "optics11-life",
+  "name": "Optics11 Life",
+  "line": "From fiber optics to forces that shape biology.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2011"
+   },
+   {
+    "label": "Tech",
+    "value": "Life science"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Series A, continued support into Series B"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Amsterdam, The Netherlands"
+   }
+  ],
+  "website": "https://www.optics11life.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Biology is mechanics as much as chemistry. How cells, tissues and organoids feel and respond to force drives disease, development, and therapy response. Yet most lab tools barely measure mechanics at all, or damage the very samples researchers want to study."
+     },
+     {
+      "t": "p",
+      "x": "Optics11 Life builds precision instruments that measure how soft biological materials respond to mechanical force, using fiber-optic sensors to perform ultra-sensitive, non-invasive testing on live cells, tissues, and 3D models under near-physiological conditions"
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "The Optics11 story started with a single spin-out from VU Amsterdam, powered by Davide Iannuzzi’s fiber-top sensing research and entrepreneur Hans Brouwer. The technology had many potential applications, life sciences, industrial sensing, defense, energy, and the company initially tried to pursue several at once."
+     },
+     {
+      "t": "p",
+      "x": "We invested early and helped create focus. Together with the founders, we split the business into two dedicated companies: Optics11 Life for life science instrumentation, and Optics11 for industrial and infrastructure sensing. Optics11 Life could then go all-in on mechanobiology, organoids, and 3D cell culture, turning a generic sensing platform into a category-defining product line."
+     },
+     {
+      "t": "p",
+      "x": "Since then, we’ve backed the company through its growth rounds, supporting strategy, hiring and commercialization as the team translated advanced fiber-optic sensing into instruments used by top universities, biotech, and pharma."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "From a platform technology to a go-to mechanobiology toolkit:"
+     },
+     {
+      "t": "li",
+      "x": "Global customer base: instruments installed at leading universities, hospitals, and R&D centers across Europe, North America and Asia, serving applications from 3D cell culture and organoids to biomaterials and regenerative medicine."
+     },
+     {
+      "t": "li",
+      "x": "Full mechanobiology product suite: nanoindentation platforms Piuma, Chiaro, and Pavone, plus the Cuore 3D muscle contractility system, giving researchers a complete toolbox to quantify stiffness, viscoelasticity and active force generation.High-throughput mechanics, routine in the lab: Pavone systems can run thousands of measurements per day, integrating with standard workflows and well plates so mechanics data becomes a standard read-out alongside imaging and genomics.Institutional validation & funding: Optics11 Life has raised multiple funding rounds and recently secured a ~$17M growth round to scale its commercial presence and expand the product portfolio."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "optics11",
+  "name": "Optics11",
+  "line": "From lab optics to Europe’s unseen early-warning system.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2011"
+   },
+   {
+    "label": "Tech",
+    "value": "Underwater security"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Series A (lead investor), continued as Series B lead"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Amsterdam, The Netherlands"
+   }
+  ],
+  "website": "https://optics11.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Europe’s power grids and subsea infrastructure are under real pressure. Ageing transformers, overstretched high-voltage cables, and seabed assets exposed to sabotage and accidents. Traditional sensors either can’t survive these environments or only react when it’s already too late."
+     },
+     {
+      "t": "p",
+      "x": "Optics11 builds ultra-sensitive fiber-optic sensing systems that “listen with light”, detecting threats and failures on the seabed and inside critical grid assets long before they cause outages or damage."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "Optics11 began as a spin-out from VU Amsterdam, founded by experimental physicist Davide Iannuzzi and serial entrepreneur Hans Brouwer. The vision was ambitious: build the world’s most sensitive fiber-optic sensors, capable of operating where other technologies fail. The technology was powerful but the company was spread across too many markets at once."
+     },
+     {
+      "t": "p",
+      "x": "We invested with conviction and helped sharpen the strategy. Together with the founders, we split the business: Optics11 Life focuses on life sciences, while Optics11 focuses on defense and energy, squarely within our Industrial Tech and Climate Tech domains. In 2024, we supported the hiring of Paul Heiden as CEO, bringing in a product-driven, commercial leader to turn deeptech into scale."
+     },
+     {
+      "t": "p",
+      "x": "When we see that level of potential, we double down. We led the Series A and the €17M Series B, and helped build a sales structure around two business units; Underwater Security and Energy, with support from our venture partner Coen Bos."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Optics11 is turning fiber-optic sensing into critical infrastructure for Europe:"
+     },
+     {
+      "t": "li",
+      "x": ">2x revenue growth year-on-year since our entry, with the company on track for another step-change as contracts scale. (Internal portfolio data.)"
+     },
+     {
+      "t": "li",
+      "x": "€17M equity round led by FORWARD.one (now largest shareholder), alongside SET Ventures and specialist deeptech investors financing rapid scale-up of solutions for grid and maritime operators. Up to €25M venture debt facility from the European Investment Bank, backing further rollout of fiber-optic early-warning systems across Europe’s critical infrastructure."
+     },
+     {
+      "t": "li",
+      "x": "Defense traction: projects of up to €20M with the Dutch Ministry of Defence and strong momentum in underwater security, including advanced seabed monitoring and towed-array trials with European naval forces. (Company-reported figures – defense contracts often remain partially confidential.) Energy impact: Optics11’s grid monitoring solutions give utilities ultra-early warning of partial discharge and other failure modes in transformers and high-voltage assets — preventing blackouts, extending asset lifetimes, and reducing unplanned outages."
+     },
+     {
+      "t": "li",
+      "x": "Nine-figure order book and pipeline, supported by partnerships and projects with leaders such as Thales, Naval Group, Fugro, NKT, Royal Smit, Airbus and others. (Company-reported commercial data.)"
+     },
+     {
+      "t": "p",
+      "x": "Europe needs European-built technology to protect its infrastructure. Optics11 is stepping into that role."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ore-energy",
+  "name": "Ore Energy",
+  "line": "Powering the grid when the wind doesn’t blow.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2023"
+   },
+   {
+    "label": "Tech",
+    "value": "Climate Tech"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Pre-seed investor"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Amsterdam, The Netherlands"
+   }
+  ],
+  "website": "https://www.ore-energy.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "A renewable energy system cannot run on short-duration storage alone. While lithium-ion batteries excel at balancing minutes and hours, they fall short when wind and solar underperform for days. This “multi-day gap” is one of the hardest problems in the energy transition, and a critical blocker to fully renewable grids."
+     },
+     {
+      "t": "p",
+      "x": "Solving it requires storage that is not only long-duration, but also safe, affordable, and scalable without relying on scarce or geopolitically fragile materials. That combination remains rare."
+     },
+     {
+      "t": "p",
+      "x": "ORE Energy was founded to close this gap."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in ORE Energy at pre-seed because its technology directly addresses one of the most fundamental bottlenecks in the energy transition: long-duration, grid-scale storage. Its iron-air battery system can store electricity for up to 100 hours, enabling grids to ride through multi-day periods of low wind and sun."
+     },
+     {
+      "t": "p",
+      "x": "This sits precisely at the intersection of deeptech and climate tech that defines our strategy. ORE Energy’s approach relies on abundant, non-toxic materials like iron, air, and water, making it inherently scalable, cost-effective, and resilient to supply-chain risk."
+     },
+     {
+      "t": "p",
+      "x": "At this early stage, our role goes beyond capital. We support ORE Energy in industrial validation, system design, and sharpening the path from breakthrough chemistry to deployable infrastructure."
+     },
+     {
+      "t": "p",
+      "x": "The energy transition fails if the lights go out. Long-duration storage is foundational infrastructure. ORE Energy attacks this problem at the root, with chemistry built for scale, safety, and system-level impact."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "ORE Energy is building the foundations for a resilient renewable grid:"
+     },
+     {
+      "t": "li",
+      "x": "Up to 100 hours of energy storage, addressing a gap no short-duration battery can cover."
+     },
+     {
+      "t": "li",
+      "x": "Material-efficient chemistry, avoiding lithium, cobalt, and nickel while using globally abundant inputs."
+     },
+     {
+      "t": "li",
+      "x": "Strong early commercial momentum, with revenue growing more than 2× year-on-year, reflecting increasing market pull for long-duration storage solutions."
+     },
+     {
+      "t": "li",
+      "x": "High safety profile, enabling deployment at grid scale without the thermal risk associated with conventional batteries."
+     },
+     {
+      "t": "p",
+      "x": "ORE Energy turns renewable intermittency from a liability into a manageable engineering problem."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "qualinx",
+  "name": "Qualinx",
+  "line": "Redefining radio with software-defined silicon.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2016"
+   },
+   {
+    "label": "Tech",
+    "value": "Semiconductors"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Early-stage investor, scaled through growth rounds"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Delft, The Netherlands"
+   }
+  ],
+  "website": "https://qualinx.io/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Modern devices depend on radio; navigation, connectivity, positioning, and timing. Yet today’s RF chips are still largely fixed-function, power-hungry, and vulnerable to interference, spoofing, and jamming. Each protocol requires its own optimized hardware, driving cost, complexity, and energy consumption."
+     },
+     {
+      "t": "p",
+      "x": "This rigidity is increasingly misaligned with reality. Defense systems face hostile signal environments. Consumer and industrial devices demand longer battery life. And product cycles move faster than radio standards themselves."
+     },
+     {
+      "t": "p",
+      "x": "Qualinx was founded to break this constraint by turning RF into a fully digital, reconfigurable capability."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Qualinx because it represents a step-change in semiconductor architecture, not an incremental improvement. Its proprietary Digital RF (DRF) platform enables chips to be reconfigured in real time, over the air, across the 30 MHz to 8 GHz spectrum, supporting protocols such as GNSS, Bluetooth, Wi-Fi, and indoor positioning on a single architecture."
+     },
+     {
+      "t": "p",
+      "x": "This is a perfect fit with our semiconductor focus: fabless, IP-driven, performance-led deeptech with clear commercial pull. The GNSS application alone is compelling; delivering 5–10× lower power consumption compared to incumbent solutions, while reducing system complexity and bill of materials."
+     },
+     {
+      "t": "p",
+      "x": "Beyond capital, we support Qualinx with strategic positioning, scaling toward volume markets, and translating deep technical superiority into defensible commercial advantage."
+     },
+     {
+      "t": "p",
+      "x": "Semiconductor leadership is defined by architecture. Qualinx turns radio from fixed hardware into adaptive infrastructure, delivering superior performance, lower power consumption, and strategic resilience. This is the kind of silicon Europe needs to compete globally."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Qualinx is building a new class of RF silicon:"
+     },
+     {
+      "t": "li",
+      "x": "5–10× energy efficiency gains, enabling dramatically longer battery life in wearables, trackers, and IoT devices."
+     },
+     {
+      "t": "li",
+      "x": "Real-time, over-the-air reconfigurability, providing resilience against jamming and spoofing, a critical advantage for defense and security applications."
+     },
+     {
+      "t": "li",
+      "x": "Smaller, more integrated chips, reducing the need for external components and lowering system-level cost and complexity."
+     },
+     {
+      "t": "li",
+      "x": "Material and energy savings at scale, as more efficient RF chips reduce electronics footprint across millions of navigation-enabled devices."
+     },
+     {
+      "t": "p",
+      "x": "Qualinx changes how radio is built and deployed."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "quantware",
+  "name": "Quantware",
+  "line": "From prototype to quantum processor powerhouse.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2020"
+   },
+   {
+    "label": "Tech",
+    "value": "Quantum Computing"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Early-stage investor (CLA, pre-seed)"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Delft, The Netherlands"
+   }
+  ],
+  "website": "https://www.quantware.eu/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Quantum computing can’t scale without reliable, manufacturable qubit hardware. Most systems still rely on bespoke, lab-built processors that are slow to ship and impossible to standardize. QuantWare set out to industrialize superconducting quantum processors, making “quantum chips as a product” so any serious player can build a full-stack quantum computer without building a qubit factory first."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We backed QuantWare early, when “Intel of quantum computing” was still a promise and a small team in Delft was obsessing over fabrication yields and 3D interconnects. We invested via a CLA at the earliest stage and have doubled down in every round since, including the Series A, combining capital with deep hardware conviction."
+     },
+     {
+      "t": "p",
+      "x": "We helped sharpen the commercial strategy, opened doors to key customers and partners, and supported the company in scaling towards major system integrators and OEMs. Beau-Anne Chilla represents FORWARD.one on QuantWare’s supervisory board, ensuring governance, growth, and commercialization stay tightly aligned."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Designed for performance, and it shows:"
+     },
+     {
+      "t": "li",
+      "x": "100% year-on-year revenue growth, driven by global demand for standardized superconducting QPUs and amplifiers. (Internal portfolio data)"
+     },
+     {
+      "t": "li",
+      "x": "$27M / €23.3M oversubscribed Series A to scale VIO-powered million-qubit processor technology and expand fabrication capacity."
+     },
+     {
+      "t": "li",
+      "x": "Tenor: 64-qubit processor, the world’s largest commercially available superconducting QPU, built on patented 3D architecture and VIO scaling to unlock thousand-plus qubit systems."
+     },
+     {
+      "t": "li",
+      "x": "Powering the largest quantum computer in the Netherlands (100 qubits) as part of the HectoQubit/2 project, with QuantWare delivering the QPU into a national-scale system. Global footprint: customers and partners across more than 20 countries, distribution into Oceania, and a growing role in national testbeds and flagship quantum programs."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "quix-quantum",
+  "name": "QuiX Quantum",
+  "line": "From prototype to photonic quantum leader.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2019"
+   },
+   {
+    "label": "Tech",
+    "value": "Quantum Computing"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "2019 (pre-seed)"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Enschede, The Netherlands"
+   }
+  ],
+  "website": "https://www.quixquantum.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Quantum computing promised exponential power, but most architectures were stuck in lab fridges and PowerPoint roadmaps. Europe needed a scalable, room-temperature platform that could move from experiments to deployed systems, fast. QuiX Quantum has set out to build universal photonic quantum computers that run at the speed of light and anchor Europe’s own quantum hardware stack."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We partnered with QuiX Quantum at pre-seed, backing a team that cares about silicon nitride, loss budgets, and shipping real hardware. As the company scaled, we helped recruit key management and the chairman of the board. We also stayed hands-on through product strategy, fundraising, and early customer engagement."
+     },
+     {
+      "t": "p",
+      "x": "When it was time to move from flagship contracts to full-stack systems, we decided to double down, and played a leading role in the €15M Series A and supporting the roadmap to Europe’s first single-photon universal quantum computer."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "These are the building blocks for Europe’s industrial quantum infrastructure, not someday, but on a defined ship date. Bold, compounding performance:"
+     },
+     {
+      "t": "li",
+      "x": "€14M flagship contract with the German Aerospace Center (DLR) to deliver 8- and 64-qubit photonic universal quantum computers. The first commercial sale of a universal photonic system worldwide."
+     },
+     {
+      "t": "li",
+      "x": "€15M Series A co-led by Invest-NL and EIC Fund, with FORWARD.one as continuing investor, funding delivery of the first-generation universal photonic quantum computer by 2026."
+     },
+     {
+      "t": "li",
+      "x": "From processors to full systems: revenue from photonic processors evolved into sales of full quantum computers to institutional customers, including DLR."
+     },
+     {
+      "t": "li",
+      "x": "Pan-European footprint: HQ in the Netherlands with expansion into Germany, anchored in a 100% European supply chain for critical photonic components."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "rocsys",
+  "name": "ROCSYS",
+  "line": "Automating the last step in electric mobility.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2019"
+   },
+   {
+    "label": "Tech",
+    "value": "Robotics"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Seed (lead investor)"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Rijswijk, The Netherlands"
+   }
+  ],
+  "website": "https://www.rocsys.com/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Electric vehicles are scaling, while infrastructure is not."
+     },
+     {
+      "t": "p",
+      "x": "Charging remains manual, labor-intensive, and inconsistent, especially in high-utilization environments like ports, logistics hubs, depots, and autonomous fleets. For fleets operating 24/7, every manual step introduces friction, cost, and downtime."
+     },
+     {
+      "t": "p",
+      "x": "The problem compounds as autonomy increases. Self-driving vehicles cannot depend on human-operated charging. Without automation at the charging interface, full autonomy breaks."
+     },
+     {
+      "t": "p",
+      "x": "The missing link is physical: reliable, repeatable connection between vehicle and charger, in real-world conditions."
+     },
+     {
+      "t": "p",
+      "x": "ROCSYS was built to solve that constraint."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Rocsys because it is solving a real bottleneck in the scale-up of autonomous fleets: charging still requires people. Using robotic hardware and software, Rocsys provides hands-free, automated charging solutions for electric and autonomous vehicle fleets. The company's integrated platform features patented soft robotics and AI-driven computer vision designed for harsh outdoor environments."
+     },
+     {
+      "t": "p",
+      "x": "The founder, Crijn Bouman, has deep domain credibility from building Epyon, the first EV fast charger that later got acquired by ABB."
+     },
+     {
+      "t": "p",
+      "x": "Rocsys’ approach matches FORWARD.one’s industrial technology focus: robotics, automation, and software that unlock measurable operational performance."
+     },
+     {
+      "t": "p",
+      "x": "At entry, we supported Rocsys with seed capital and hands-on commercialization support, including positioning the platform for industrial fleet operators and enabling partnerships that accelerate deployments in ports, logistics and autonomous mobility ecosystems."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "li",
+      "x": "Hands‑free charging platform that automates standard CCS connectors, enabling fully autonomous charging for fleets of trucks, yard tractors and automated guided vehicles in ports and logistics hubs."
+     },
+     {
+      "t": "li",
+      "x": "Integration of the Rocsys API with ICT Group’s Smart ECS, enabling optimized charge scheduling with minimal manual intervention and supporting scaled deployment of autonomous EV charging in ports and logistics."
+     },
+     {
+      "t": "li",
+      "x": "Technology‑agnostic solution that converts existing chargers into fully automated systems, reducing manual labor at the plug, increasing infrastructure utilization and improving ROI on installed charging hardware."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "sapient-perception",
+  "name": "Sapient Perception",
+  "line": "From compressed vision to real-time intelligence.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2025"
+   },
+   {
+    "label": "Tech",
+    "value": "Physical AI Edge Computing, UAV Systems, Defense & Security"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Pre-seed"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Copenhagen, Denmark"
+   }
+  ],
+  "website": "http://www.sapientperception.ai",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Aerial intelligence is constrained by physics, bandwidth, and human cognition."
+     },
+     {
+      "t": "p",
+      "x": "Today’s drones capture more data than operators can effectively use. Bandwidth limitations force a trade-off between coverage and resolution, while operators continuously switch views to compensate. The result: delayed insights, degraded usability, and AI models trained on compromised data."
+     },
+     {
+      "t": "p",
+      "x": "In mission-critical environments, that trade-off is unacceptable."
+     },
+     {
+      "t": "p",
+      "x": "Defense, security, and emergency response require real-time, high-fidelity situational awareness."
+     },
+     {
+      "t": "p",
+      "x": "Sapient Perception was built to remove that constraint."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Sapient Perception because it tackles a fundamental bottleneck in drone-based intelligence: the inability to process high-quality data in real time at the edge."
+     },
+     {
+      "t": "p",
+      "x": "The team combines deep expertise in sensor architecture, imaging, and AI with a strong understanding of UAV systems and defense markets. They are building software-defined 10K sensor systems and an edge AI framework that enable real-time, onboard decision-making, independent of bandwidth or cloud infrastructure."
+     },
+     {
+      "t": "p",
+      "x": "This fits our thesis directly. Physical AI deployed in real-world environments, solving a clear performance constraint with hardware-software integration."
+     },
+     {
+      "t": "p",
+      "x": "At this stage, we support Sapient with capital and hands-on guidance as it moves from prototype to deployable system, sharpens its go-to-market with drone OEMs, and translates technical advantage into commercial traction."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "li",
+      "x": "Early-stage validation of edge processing architecture for high-fidelity aerial data."
+     },
+     {
+      "t": "li",
+      "x": "Integration with UAV platforms through partners such as DroplaTech, with deployment pathways into active defense operations and high-altitude ISR systems."
+     },
+     {
+      "t": "li",
+      "x": "Technology demonstrating step-change performance in coverage and data quality (up to 100× greater area coverage at equivalent resolution)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "senseglove",
+  "name": "SenseGlove",
+  "line": "Feel the shape and density of virtual objects",
+  "facts": [],
+  "website": "https://www.senseglove.com/",
+  "sections": []
+ },
+ {
+  "slug": "tusk-ic",
+  "name": "TUSK IC",
+  "line": "Making satellite broadband affordable, one chip at a time.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2018"
+   },
+   {
+    "label": "Tech",
+    "value": "Semiconductors, Satellite Communications"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Series A"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Antwerp, Belgium"
+   }
+  ],
+  "website": "https://www.tusk-ic.com",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "LEO satellite constellations are being deployed at a pace the industry has never seen, and Europe is pushing for a sovereign alternative through IRIS², the EU's own secure satellite network. But most of the volume will be on the ground, in the terminals that receive the signal. Those are expected to grow from 10,000 today to more than 100,000."
+     },
+     {
+      "t": "p",
+      "x": "Each terminal is packed with hundreds of RF chips that account for roughly half of the antenna's bill of materials. Those chips run on SiGe BiCMOS, the expensive specialty process the industry still relies on. That's the part of the stack TUSK IC is fixing."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in TUSK IC because it is tackling the most expensive component in a satellite terminal. Its Ka-band beamformer ICs run on standard CMOS, which the company says is a world first. The switch cuts antenna size by more than 20% and power draw by 30%, and makes mass-market terminal pricing possible."
+     },
+     {
+      "t": "p",
+      "x": "This fits squarely within our deeptech thesis: semiconductor IP with a clear cost advantage, a market Europe is spending billions on. The KU Leuven spin-out started out in automotive and industrial chips, found its strongest demand in satellite communications, and rebuilt the company around it, bringing in Kathleen Philips as CEO, with Paul Muller leading business development."
+     },
+     {
+      "t": "p",
+      "x": "Beyond capital, we support TUSK IC by bringing broad experience and expertise to the team. We supported the founders in spinning out the company, including the negotiations around its setup."
+     },
+     {
+      "t": "p",
+      "x": "We work hands-on with the founders on strategy and the company’s roadmap. We open up our network of industry partners and potential customers for commercial introductions and early market traction, and we help the team find and attract key talent, drawing on our experience in building deeptech teams."
+     },
+     {
+      "t": "p",
+      "x": "Satellite broadband will only become infrastructure when the terminal becomes affordable. TUSK IC goes after the most expensive part of that terminal with the most scalable chip technology there is. It is the kind of European silicon we want to back."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "The new funding will take TUSK IC from prototype chips to high-volume production. So far:"
+     },
+     {
+      "t": "li",
+      "x": "Paying customers: pilots are running, with more than 1,000 sample chips delivered."
+     },
+     {
+      "t": "li",
+      "x": "Early revenue under IRIS²: pilot projects within Europe's sovereign satellite constellation initiative are already generating revenue."
+     },
+     {
+      "t": "li",
+      "x": "ESA contract: awarded a European Space Agency contract in 2026 under the ARTES program, with BELSPO support."
+     },
+     {
+      "t": "li",
+      "x": "€15M Series A: led by Matterwave Ventures, FORWARD.one and the Flanders Future Tech Fund (PMV)."
+     },
+     {
+      "t": "li",
+      "x": "Inside a new antenna: working with a leading satcom manufacturer on a new electronically steered array antenna."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "villari",
+  "name": "Villari",
+  "line": "Making structural failure predictable, and preventable.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2018"
+   },
+   {
+    "label": "Tech",
+    "value": "Structural Health Monitoring"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Seed-stage investor"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Delft, The Netherlands"
+   }
+  ],
+  "website": "https://www.villari.nl/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Steel infrastructure is the backbone of modern society; bridges, offshore structures, cranes, locks, and industrial installations. Yet most of these assets are still maintained reactively, relying on periodic inspections that miss early-stage fatigue damage and force conservative, costly maintenance schedules."
+     },
+     {
+      "t": "p",
+      "x": "Fatigue cracks develop silently, often in hard-to-reach locations. When they are finally detected, the options are limited: emergency repairs, shutdowns, or full asset replacement. Villari was founded to change this model, from reactive inspection to continuous, predictive insight."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "We invested in Villari because it tackles a critical infrastructure problem with a defensible, hardware-driven deeptech solution. Villari’s certified, wireless sensor systems detect microscopic fatigue cracks in steel long before they become safety risks, enabling predictive maintenance where failure is not an option."
+     },
+     {
+      "t": "p",
+      "x": "The company fits squarely within our industrial deeptech focus, with clear climate impact: extending asset lifetimes, reducing unnecessary replacements, and minimizing carbon-intensive inspections and rebuilds."
+     },
+     {
+      "t": "p",
+      "x": "At seed stage, we support Villari with capital and hands-on guidance as it scales deployments, strengthens certification-driven go-to-market, and converts deep engineering credibility into repeatable commercial growth."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Villari has already proven traction across real-world infrastructure:"
+     },
+     {
+      "t": "li",
+      "x": "1,300+ sensors deployed across 50+ steel structures in multiple countries, validating scalability beyond pilots."
+     },
+     {
+      "t": "li",
+      "x": "Continuous monitoring of critical assets, enabling operators to shift from periodic inspections to data-driven, predictive maintenance."
+     },
+     {
+      "t": "li",
+      "x": "Extended asset lifetimes and reduced inspection costs, lowering both operational risk and environmental impact."
+     },
+     {
+      "t": "li",
+      "x": "Strong adoption in safety-critical environments, where certification, reliability, and trust are mandatory."
+     },
+     {
+      "t": "p",
+      "x": "Villari turns structural health from a blind spot into a measurable operating parameter."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "voltfang",
+  "name": "Voltfang",
+  "line": "From used EV batteries to grid-scale infrastructure.",
+  "facts": [
+   {
+    "label": "Founded",
+    "value": "2020"
+   },
+   {
+    "label": "Tech",
+    "value": "Climate Tech"
+   },
+   {
+    "label": "Forward.one entry point",
+    "value": "Series A lead investor (2024)"
+   },
+   {
+    "label": "Headquarters",
+    "value": "Aachen, Germany"
+   }
+  ],
+  "website": "https://voltfang.de/en/",
+  "sections": [
+   {
+    "heading": "The Challenge",
+    "body": [
+     {
+      "t": "p",
+      "x": "Europe’s energy transition hits a wall without storage. Grids are strained, prices are volatile, and every new solar or wind asset adds complexity without flexibility."
+     },
+     {
+      "t": "p",
+      "x": "Voltfang tackles this by turning requalified EV batteries from European automakers into high-performance storage systems for industrial, commercial, and grid-scale use, adding resilience, not just capacity."
+     }
+    ]
+   },
+   {
+    "heading": "FORWARD.one involvement",
+    "body": [
+     {
+      "t": "p",
+      "x": "Voltfang is exactly our kind of company: hard tech, intelligent software, and a team that executes. We led the Series A when the company was scaling from early revenues into serious commercial traction, backing their vision of local, circular energy infrastructure as a pillar of Europe’s future growth."
+     },
+     {
+      "t": "p",
+      "x": "From there, we stayed close. We helped hire and scale the sales team, opened doors to growth and infrastructure funds, explored non-dilutive financing options, and worked with the founders on fundraising strategy, performance KPIs, and tracking. When momentum accelerated, we chose to lead the Series B as well, so the team could stay locked on execution instead of spending a year on the fundraising circuit."
+     }
+    ]
+   },
+   {
+    "heading": "Results",
+    "body": [
+     {
+      "t": "p",
+      "x": "Voltfang is building exactly what Europe needs: scalable, circular storage infrastructure that turns grid stress into grid flexibility. Performance at grid scale:"
+     },
+     {
+      "t": "li",
+      "x": ">2x year-on-year revenue growth since our initial investment, with the business on track to more than double again next year. (Internal portfolio data)"
+     },
+     {
+      "t": "li",
+      "x": "€8.8M Series A, led by FORWARD.one, to accelerate deployment of second-life and “new life” battery storage across commercial and industrial sites in Europe."
+     },
+     {
+      "t": "li",
+      "x": "€15M Series B, again led by FORWARD.one, to scale manufacturing and rollout of large-scale storage, reinforcing Voltfang as a European champion in battery infrastructure. €250M partnership with Palladio Partners to develop, finance, and operate large-scale battery storage projects across Germany through 2029, positioning Voltfang as operator of a new grid-level asset class."
+     },
+     {
+      "t": "li",
+      "x": "Europe’s largest second-life battery storage factory in Aachen, the “Voltfang Future Fab”, with a production site scalable up to 1 GWh per year and 250 MWh annual output targeted by 2026.Real climate impact: Voltfang systems have already stored over 10 MWh of renewable energy and avoided an estimated 2,000 tons of CO₂, with installed capacity ramping fast as new projects come online. (Company-reported impact data, aligned with public impact communications.)"
+     }
+    ]
+   }
+  ]
+ }
+]

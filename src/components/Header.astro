@@ -2,16 +2,15 @@
 /**
  * Top strip: the logo on the left (FORWARD, pinned while the page scrolls
  * and closing to FWD, see Logo.astro; the classic FORWARD.one wordmark on
- * the co-branded landing page); on the right LP login (outlined). Pitch us
- * was there too, removed by the owner on 2026-11-20 (the hero's first
- * button is Pitch us).
+ * the co-branded landing page). The right side is empty since 2026-12-01:
+ * LP login moved to the Investors menu and the footer (A0049); Pitch us was
+ * there too, removed by the owner on 2026-11-20 (the hero's first button is
+ * Pitch us).
  * Navigation lives in Nav.astro, floating at the bottom of the viewport.
  * With `dark`, it sits transparently on top of the page's black intro block
  * (see .intro in src/pages/index.astro) and uses the dark theme.
  */
 import Logo from '@components/ui/Logo.astro';
-import Button from '@components/ui/Button.astro';
-import { utilityNav } from '@content/nav';
 
 /** A partner logo shown next to the wordmark: raw SVG markup, drawn in
  *  currentColor at the wordmark's height. */
@@ -23,7 +22,8 @@ export interface Partner {
 
 interface Props {
   dark?: boolean;
-  /** Landing pages: no LP login. */
+  /** Landing pages (no buttons since 2026-12-01 on any page; kept for the
+   *  layout flags it sets). */
   minimal?: boolean;
   /** Landing pages run with partners (owner, 2026-10-26, /the-pitch):
    *  their logos sit next to the wordmark, each as high as it. */
@@ -59,15 +59,7 @@ const marks = partners.map((p) => ({
     }
     {
       !noActions && (
-        <div class="site-top__actions">
-          {
-            !minimal && (
-              <Button href={utilityNav.lpLogin.href} variant="ghost" size="small" external={utilityNav.lpLogin.external}>
-                {utilityNav.lpLogin.label}
-              </Button>
-            )
-          }
-        </div>
+        <div class="site-top__actions" />
       )
     }
   </div>

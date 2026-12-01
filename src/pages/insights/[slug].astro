@@ -1,0 +1,38 @@
+---
+/**
+ * Insights articles (2026-12-01, A0049): the 41 articles imported from the
+ * current site (src/content/articles.ts). /news/:slug (the current site's
+ * address) and /insights/news/:slug (this site's earlier one) redirect here.
+ */
+import Stub from '@layouts/Stub.astro';
+import { articles, articleTypes } from '@content/articles';
+import { companies } from '@content/companies';
+
+export function getStaticPaths() {
+  return articles.map((a) => ({ params: { slug: a.slug }, props: { article: a } }));
+}
+
+const { article: a } = Astro.props;
+// Thirteen imported articles have no summary: the text's opening describes the page.
+const opening = a.body.find((b) => b.t === 'p')?.x ?? '';
+const description = opening.length > 160 ? opening.slice(0, opening.lastIndexOf(' ', 157)) + '…' : opening;
+const type = articleTypes.find((t) => t.key === a.type)!;
+const named = companies.filter((c) => new RegExp(`(^|[^\\p{L}\\p{N}])${c.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}\\p{N}])`, 'iu').test(a.title));
+// Keep the longest name when one contains another (Optics11 Life, not Optics11).
+const companiesNamed = named.filter((c) => !named.some((o) => o !== c && o.name.toLowerCase().startsWith(c.name.toLowerCase())));
+---
+
+<Stub
+  section="Insights"
+  title={a.title}
+  intro={a.excerpt}
+  description={description}
+  facts={[
+    { label: 'Date', value: a.date },
+    { label: 'Type', value: type.label.replace(/s$/, ''), href: `/insights#${type.label.toLowerCase()}` },
+    ...companiesNamed.map((c) => ({ label: 'Company', value: c.name, href: `/portfolio/${c.slug}` })),
+  ]}
+  sections={[{ body: a.body }]}
+  groups={[{ heading: 'Insights', items: [{ label: 'All insights', href: '/insights' }] }]}
+  todos={['Images from the current site']}
+/>

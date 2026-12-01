@@ -120,7 +120,7 @@ const shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeUR
                       <span class="fc__progress" aria-hidden="true"><span data-fc-progress /></span>
                       <div class="fc__rail">
                         {v.profile ? (
-                          <a class="fc__avatar" href={href(`/about/team/${v.profile}`)} aria-label={founders.clip.profile}>
+                          <a class="fc__avatar" href={href(`/team/${v.profile}`)} aria-label={founders.clip.profile}>
                             {v.avatar ? <img src={href(v.avatar)} alt="" width="28" height="28" loading="lazy" decoding="async" /> : 'F.'}
                             <span class="fc__follow" aria-hidden="true">+</span>
                           </a>

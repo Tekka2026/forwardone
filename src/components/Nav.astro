@@ -51,7 +51,7 @@ const aud = navGreeting.audience;
                   >
                     {section.label}
                   </a>
-                  <button
+                  {section.children.length > 0 && (<button
                     class="nav__acc"
                     type="button"
                     aria-expanded="false"
@@ -62,9 +62,9 @@ const aud = navGreeting.audience;
                     <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
                       <path d="M2.5 5l4.5 4.5L11.5 5" fill="none" stroke="currentColor" stroke-width="1.5" />
                     </svg>
-                  </button>
+                  </button>)}
                 </div>
-                <ul class="nav__list" id={listId}>
+                {section.children.length > 0 && (<ul class="nav__list" id={listId}>
                   {section.children.map((child) => (
                     <li>
                       <a
@@ -79,7 +79,7 @@ const aud = navGreeting.audience;
                       </a>
                     </li>
                   ))}
-                </ul>
+                </ul>)}
               </div>
             );
           })

@@ -1,14 +1,20 @@
 ---
-/** Legacy /portfolio-companies/:slug → /portfolio/:slug for the known companies. */
+/**
+ * The current site's company addresses (/portfolio-companies/:slug) →
+ * /portfolio/:slug. Two old addresses differ from the new ones
+ * (exr-obotics → exrobotics, the stealth company's), so each company maps
+ * its own old slug.
+ */
 import Redirect from '@layouts/Redirect.astro';
-import { allCaseStudies } from '@content/home';
-import { prefixRedirects } from '@content/redirects.mjs';
+import { companies } from '@content/companies';
 
 export function getStaticPaths() {
-  return allCaseStudies.map((c) => ({ params: { slug: c.slug } }));
+  return companies
+    .filter((c) => c.oldSlug)
+    .map((c) => ({ params: { slug: c.oldSlug }, props: { to: `/portfolio/${c.slug}` } }));
 }
 
-const { slug } = Astro.params;
+const { to } = Astro.props;
 ---
 
-<Redirect to={`${prefixRedirects['/portfolio-companies/']}${slug}`} />
+<Redirect to={to} />

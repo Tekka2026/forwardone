@@ -35,7 +35,7 @@ invented; replace the value in the file named and the marker disappears.
 
 | Where | Key | Needed |
 |---|---|---|
-| Utility nav, Investors menu, footer | `LP_LOGIN_URL` | URL of the LP reporting portal. |
+| Investors menu and page, footer | `LP_LOGIN_URL` | URL of the LP reporting portal. |
 | Nav bar prompt | `navGreeting.ask.handler` | Endpoint for the "How can we help you" text field. Submitting currently shows a not-connected message. |
 
 ## Brand
@@ -62,12 +62,27 @@ Welcome, Foundations and Color follow the FORWARD.one Brand Foundation doc (2026
 
 Every route other than the homepage renders a heading, a one-line intro and
 `TODO` blocks listing the content it needs. See that file for the full list.
+Since 2026-12-01 they also show what is known (companies, people, articles,
+contact details) above the TODOs.
 
-## Pitch us (homepage)
+## Imported from the current site (2026-12-01, `src/content/archive/`)
+
+The 32 companies, 19 people and 41 articles of www.forward.one, taken over
+with `scripts/import-forward-one.py`. Only text came over.
+
+| Where | Needed |
+|---|---|
+| Articles (`/insights/:slug`) | Images, and the links inside the text (plain text now). 13 articles had no summary on the old site, so their page has no lede. The type (Perspective, Announcement, Guide) was set by Claude from the titles: check `TYPES` in `articles.ts`. |
+| Company pages (`/portfolio/:slug`) | Logo and imagery for all 32; founders, the FORWARD.one partner on the board and the fund for all; the company story (The Challenge, FORWARD.one involvement, Results) for the eleven with no text on the old site: Stealth, Fibersail, Keiron, SenseGlove, Photosynthetic, LioniX International, Collo, Mayht, Sensorfact, Axign, Aito (the last four have no old page). The stealth company's website is left out on purpose. |
+| Team pages (`/team/:slug`) | Portraits for 15 of the 19 (only Arjan Göbel, Paul Pruijmboom, Riemer Smink and Robin van Boxsel have one), the city for all, background (roles and years) and the companies each works with. Marc de Jong's page has no intro line and Lars Grønkjær's a one-line bio, as on the old site. |
+| Legal (`/privacy`, `/cookies`, `/terms`, `/disclaimer`, `/disclosures`) | The texts: privacy, disclaimer and SFDR can move over from the old site; cookies and terms of use are new. |
+| Media kit (`/media-kit`) | The logos, team photo and boilerplate of the old /media-kit. |
+
+## Pitch us (`/pitch`)
 
 | Where | Key | Needed |
 |---|---|---|
-| Hero, closing | `hero.primary.href`, `closing.primary.href` in `home.ts` | Where "Pitch us" goes: a pitch form URL or a mailto link (owner, 2026-11-25: "will provide this later"). Until set, both are plain buttons without a link. The founders page they went to was dropped the same day. |
+| Page `/pitch`, reached from the hero, the closing and the footer | `pages.ts` (`/pitch`) | The pitch form URL or address (owner, 2026-11-25: "will provide this later"), what founders should include and when they hear back. Since 2026-12-01 both "Pitch us" buttons link to this page. |
 
 ## Hosting
 
@@ -80,4 +95,4 @@ Every route other than the homepage renders a heading, a one-line intro and
 
 | Where | Key | Needed |
 |---|---|---|
-| Profile of the clip presenter (`/about/team/presenter`) | `team[0]` | Name (the URL changes to their name then), role, city, one-line intro, a three-paragraph bio, focus sectors, year joined, LinkedIn URL and email, background (roles and education with years), the portfolio companies they work with, their articles, and a portrait of at least 1200 × 1500 (the current photo is the 536 × 536 avatar). |
+| Profile of the clip presenter (`/team/presenter`) | `team[0]` | Name (the URL changes to their name then), role, city, one-line intro, a three-paragraph bio, focus sectors, year joined, LinkedIn URL and email, background (roles and education with years), the portfolio companies they work with, their articles, and a portrait of at least 1200 × 1500 (the current photo is the 536 × 536 avatar). |

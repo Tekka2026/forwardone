@@ -1,8 +1,24 @@
 /**
- * Stub pages: every route from the site structure other than the homepage.
- * Each has a heading, a one-line intro and TODO content blocks.
- * No copy is invented here; the TODOs say what the page needs.
+ * Stub pages: every route from the site structure other than the homepage
+ * and the collection pages (companies, people, articles).
+ * Each has a heading, a one-line intro and TODO content blocks; since
+ * 2026-12-01 also what is already known (links to companies, people,
+ * articles; contact details). No copy is invented here; the TODOs say what
+ * the page needs.
+ *
+ * Structure since 2026-12-01 (owner, A0049): Portfolio, Team, Approach,
+ * Insights, Investors in the menu; Pitch us, Contact, Events, Media kit and
+ * the legal pages beside it. The earlier addresses redirect (redirects.mjs).
  */
+import { companies } from './companies';
+import { articles, articleTypes } from './articles';
+import { team, teamGroups } from './team';
+import { CAREERS_URL, LP_LOGIN_URL } from './nav';
+import { isPlaceholder } from '../lib/href';
+
+export type StubLink = { label: string; href: string; meta?: string; external?: boolean };
+/** A list of links on a stub page; `id` becomes its anchor. */
+export type StubGroup = { id?: string; heading: string; items: StubLink[] };
 
 export type StubPage = {
   /** Route without base path, no trailing slash. */
@@ -12,90 +28,77 @@ export type StubPage = {
   title: string;
   intro: string;
   todos: string[];
+  groups?: StubGroup[];
 };
 
-export const stubPages: StubPage[] = [
-  // Strategy
-  {
-    path: '/strategy',
-    section: 'Strategy',
-    title: 'Strategy',
-    intro: 'How FORWARD.one invests: stage, sectors, geography and the discipline behind follow-on capital.',
-    todos: ['Strategy overview copy', 'Links to Investment focus, The Playbook and Fund III'],
-  },
-  {
-    path: '/strategy/focus',
-    section: 'Strategy',
-    title: 'Investment focus',
-    intro: 'Stage, ticket sizes, sectors and regions.',
-    todos: ['Stage and ticket size detail', 'Sector descriptions', 'Geography', 'What we do not invest in'],
-  },
-  {
-    path: '/strategy/playbook',
-    section: 'Strategy',
-    title: 'The Playbook',
-    intro: 'How we co-engineer commercial success with portfolio companies.',
-    todos: ['Playbook method: pricing, repeatable sales, first customers, partnerships', 'Follow-on decision criteria', 'Examples from the portfolio'],
-  },
-  {
-    path: '/strategy/fund-iii',
-    section: 'Strategy',
-    title: 'Fund III',
-    intro: 'The current fund: size, investors and status.',
-    todos: ['Fund III terms and status', 'Anchor investors', 'Investor relations contact'],
-  },
+const slugId = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+const companyGroup = (id: string, heading: string, status: 'current' | 'exit'): StubGroup => ({
+  id,
+  heading,
+  items: companies
+    .filter((c) => c.status === status)
+    .map((c) => ({ label: c.name, href: `/portfolio/${c.slug}`, meta: [...c.sectors, c.country].join(' · ') })),
+});
+
+const people = team.filter((m) => m.group && !isPlaceholder(m.name));
+
+export const stubPages: StubPage[] = [
   // Portfolio
   {
     path: '/portfolio',
     section: 'Portfolio',
-    title: 'All companies',
-    intro: 'Every company FORWARD.one has backed.',
-    todos: ['Company grid from the portfolio collection', 'Filters: fund, sector, status'],
-  },
-  {
-    path: '/portfolio/case-studies',
-    section: 'Portfolio',
-    title: 'Case studies',
-    intro: 'What happened after we invested.',
-    todos: ['Case study list', 'Per-company outcome and metric'],
-  },
-  {
-    path: '/portfolio/exits',
-    section: 'Portfolio',
-    title: 'Exits',
-    intro: 'Companies acquired by strategic buyers.',
-    todos: ['Exit list with acquirer and year'],
+    title: 'Portfolio',
+    intro: 'Every company FORWARD.one has backed, current and exited.',
+    todos: ['Filters: status, sector, country and fund', 'Logos and imagery per company'],
+    groups: [companyGroup('current', 'Current companies', 'current'), companyGroup('exits', 'Exits', 'exit')],
   },
 
-  // Investors
+  // Team
   {
-    path: '/investors',
-    section: 'Investors',
-    title: 'Why FORWARD.one',
-    intro: 'The case for investing in Europe’s industrial technology through FORWARD.one.',
-    todos: ['Investment thesis for LPs', 'Performance summary', 'Team and governance', 'Contact investor relations'],
+    path: '/team',
+    section: 'Team',
+    title: 'Team',
+    intro: 'The investment team, operations and venture partners of FORWARD.one.',
+    todos: ['Portrait grid (portraits supplied for four partners so far)', 'Filter by team'],
+    groups: [
+      ...teamGroups.map((g) => ({
+        id: slugId(g),
+        heading: g,
+        items: people.filter((m) => m.group === g).map((m) => ({ label: m.name, href: `/team/${m.slug}`, meta: m.role })),
+      })),
+      { id: 'careers', heading: 'Careers', items: [{ label: 'Jobs at FORWARD.one and in the portfolio', href: CAREERS_URL, external: true }] },
+    ],
+  },
+
+  // Approach (was Strategy and About)
+  {
+    path: '/approach',
+    section: 'Approach',
+    title: 'Approach',
+    intro: 'What FORWARD.one stands for and how it invests.',
+    todos: [
+      'Manifesto (current site, About: “The performance-engineered VC”)',
+      'Invest early',
+      'Follow on deliberately',
+      'Industrial tech only',
+      'How we help: link to The Playbook',
+    ],
+    groups: [{ heading: 'Read on', items: [{ label: 'The Playbook', href: '/approach/playbook' }, { label: 'Team', href: '/team' }, { label: 'Portfolio', href: '/portfolio' }] }],
   },
   {
-    path: '/investors/funds',
-    section: 'Investors',
-    title: 'Funds & track record',
-    intro: 'Fund I, Fund II and Fund III: size, vintage and performance.',
-    todos: ['Fund table: vintage, size, status', 'Performance figures with benchmark source', 'Past performance disclaimer'],
-  },
-  {
-    path: '/investors/sfdr',
-    section: 'Investors',
-    title: 'Responsible investing (SFDR)',
-    intro: 'Sustainability-related disclosures under the EU Sustainable Finance Disclosure Regulation.',
-    todos: ['SFDR disclosures (migrate from current /sfdr page)', 'Policy documents'],
-  },
-  {
-    path: '/investors/contact',
-    section: 'Investors',
-    title: 'Contact investor relations',
-    intro: 'For fund information, reporting and new investor enquiries.',
-    todos: ['IR contact details (ir@forward.one)', 'Contact form or mailto'],
+    path: '/approach/playbook',
+    section: 'Approach',
+    title: 'The Playbook',
+    intro: 'How we help portfolio companies win paying customers.',
+    todos: ['Playbook method: first customers, pricing, repeatable sales, the right help at the right time', 'Follow-on decision criteria', 'Examples from the portfolio'],
+    groups: [
+      {
+        id: 'guides',
+        heading: 'Guides',
+        items: articles.filter((a) => a.type === 'guide').map((a) => ({ label: a.title, href: `/insights/${a.slug}`, meta: a.date })),
+      },
+    ],
   },
 
   // Insights
@@ -103,63 +106,97 @@ export const stubPages: StubPage[] = [
     path: '/insights',
     section: 'Insights',
     title: 'Insights',
-    intro: 'Articles, news and resources from FORWARD.one.',
-    todos: ['Featured articles', 'Links to The Playbook articles, News and Media kit'],
+    intro: 'Perspectives, announcements and guides from FORWARD.one and the portfolio.',
+    todos: ['Filter by type and company', 'Images for the imported articles'],
+    groups: articleTypes.map((t) => ({
+      id: slugId(t.label),
+      heading: t.label,
+      items: articles.filter((a) => a.type === t.key).map((a) => ({ label: a.title, href: `/insights/${a.slug}`, meta: a.date })),
+    })),
   },
   {
-    path: '/insights/playbook',
+    path: '/events',
     section: 'Insights',
-    title: 'The Playbook articles',
-    intro: 'Articles on commercializing industrial technology.',
-    todos: ['Article list filtered to the Playbook category'],
+    title: 'Events',
+    intro: 'Where to meet FORWARD.one.',
+    todos: ['Upcoming events'],
+    groups: [{ heading: '2026', items: [{ label: 'The Pitch at Slush 2026', href: '/the-pitch', meta: 'Helsinki, 18 November 2026' }] }],
   },
   {
-    path: '/insights/news',
-    section: 'Insights',
-    title: 'News',
-    intro: 'Announcements from FORWARD.one and the portfolio.',
-    todos: ['News list from the existing news collection', 'Pagination'],
-  },
-  {
-    path: '/insights/media-kit',
+    path: '/media-kit',
     section: 'Insights',
     title: 'Media kit',
     intro: 'Logos, boilerplate and press contact.',
-    todos: ['Migrate content from current /media-kit', 'Downloadable assets', 'Press contact (media@forward.one)'],
+    todos: ['Migrate content from the current /media-kit', 'Downloadable assets'],
+    groups: [{ heading: 'Press', items: [{ label: 'media@forward.one', href: 'mailto:media@forward.one' }] }],
   },
 
-  // About
+  // Investors
   {
-    path: '/about',
-    section: 'About',
-    title: 'Manifesto',
-    intro: 'What FORWARD.one stands for.',
-    todos: ['Manifesto copy', 'Links to Team, Venture partners and Careers'],
-  },
-  {
-    path: '/about/team',
-    section: 'About',
-    title: 'Team',
-    intro: 'The people behind FORWARD.one.',
-    todos: ['Team grid with photos, roles and bios'],
-  },
-  {
-    path: '/about/venture-partners',
-    section: 'About',
-    title: 'Venture partners',
-    intro: 'Operators and specialists who work with the portfolio.',
-    todos: ['Venture partner list'],
-  },
-  {
-    path: '/about/careers',
-    section: 'About',
-    title: 'Careers',
-    intro: 'Open roles at FORWARD.one and in the portfolio.',
-    todos: ['Open roles', 'Application contact'],
+    path: '/investors',
+    section: 'Investors',
+    title: 'Investors',
+    intro: 'Funds and track record, Fund III and investor relations.',
+    todos: [
+      'Fund table: vintage, size, status',
+      'Performance figures with benchmark source',
+      'Fund III terms, status and anchor investors',
+      'Past performance disclaimer',
+    ],
+    groups: [
+      {
+        id: 'contact',
+        heading: 'For investors',
+        items: [
+          { label: 'LP login', href: LP_LOGIN_URL, external: true },
+          { label: 'Disclosures (SFDR)', href: '/disclosures' },
+          { label: 'Investor relations: ir@forward.one', href: 'mailto:ir@forward.one' },
+        ],
+      },
+    ],
   },
 
-  // Founders: the /founders page was dropped by the owner on 2026-11-25
-  // (it redirects to the homepage, see redirects.mjs).
+  // Beside the menu (footer)
+  {
+    path: '/pitch',
+    section: 'Founders',
+    title: 'Pitch us',
+    intro: 'Where founders send their pitch to FORWARD.one.',
+    todos: ['Pitch form or address (A0047)', 'What to include', 'When founders hear back'],
+  },
+  {
+    path: '/contact',
+    section: 'Contact',
+    title: 'Contact',
+    intro: 'How to reach FORWARD.one.',
+    todos: ['Map'],
+    groups: [
+      {
+        heading: 'Email',
+        items: [
+          { label: 'info@forward.one', href: 'mailto:info@forward.one', meta: 'General' },
+          { label: 'ir@forward.one', href: 'mailto:ir@forward.one', meta: 'Investor relations' },
+          { label: 'media@forward.one', href: 'mailto:media@forward.one', meta: 'Media' },
+        ],
+      },
+      { heading: 'Founders', items: [{ label: 'Pitch us', href: '/pitch' }] },
+      { heading: 'Careers', items: [{ label: 'Jobs at FORWARD.one and in the portfolio', href: CAREERS_URL, external: true }] },
+      {
+        heading: 'Office',
+        items: [{ label: 'Dorpsstraat 28, 1182 JD Amstelveen, the Netherlands', href: 'https://maps.app.goo.gl/rPAc1MB6aWMW3m9A9', external: true }],
+      },
+    ],
+  },
+
+  // Return page after signing with DocuSign (the current site's
+  // /docusign-completed, its text as there); not linked.
+  {
+    path: '/docusign-completed',
+    section: 'Utility',
+    title: 'You have finished signing!',
+    intro: 'Once everyone has signed, you will receive a copy by email.',
+    todos: [],
+  },
 
   // Legal (footer)
   {
@@ -167,13 +204,34 @@ export const stubPages: StubPage[] = [
     section: 'Legal',
     title: 'Privacy',
     intro: 'How FORWARD.one handles personal data.',
-    todos: ['Privacy policy (migrate from current site)'],
+    todos: ['Privacy policy (migrate from the current /privacy-policy)'],
+  },
+  {
+    path: '/cookies',
+    section: 'Legal',
+    title: 'Cookies',
+    intro: 'Which cookies this website uses and why.',
+    todos: ['Cookie policy (the current site covers cookies inside its privacy statement)'],
+  },
+  {
+    path: '/terms',
+    section: 'Legal',
+    title: 'Terms of use',
+    intro: 'The terms for using this website.',
+    todos: ['Terms of use (to be supplied by compliance)'],
   },
   {
     path: '/disclaimer',
     section: 'Legal',
     title: 'Disclaimer',
-    intro: 'Terms that apply to the use of this website.',
-    todos: ['Disclaimer text (to be supplied by compliance)'],
+    intro: 'Definitions and the disclaimer that apply to this website.',
+    todos: ['Definitions & disclaimer (migrate from the current /disclaimer)'],
+  },
+  {
+    path: '/disclosures',
+    section: 'Legal',
+    title: 'Disclosures',
+    intro: 'Sustainability-related disclosures under the EU Sustainable Finance Disclosure Regulation (SFDR).',
+    todos: ['SFDR disclosures for the fund manager and Funds I, II and III (migrate from the current /sfdr)', 'Policy documents'],
   },
 ];
